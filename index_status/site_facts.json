@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-11-27T21:41:18+00:00",
+ "collected_at": "2026-12-02T16:39:16+00:00",
  "sitemaps": [
   {
    "name": "top_other.xml",
@@ -52,7 +52,7 @@
   {
    "name": "au.xml",
    "url": "https://schoolwith.me/sitemaps/au.xml",
-   "urls": 22,
+   "urls": 30,
    "lastmod": 0,
    "param_urls": 0,
    "examples": [
@@ -256,9 +256,9 @@
   {
    "name": "category.xml",
    "url": "https://schoolwith.me/sitemaps/category.xml",
-   "urls": 638,
+   "urls": 691,
    "lastmod": 0,
-   "param_urls": 609,
+   "param_urls": 660,
    "examples": [
     "https://schoolwith.me/category/schools",
     "https://schoolwith.me/category/schools/abroad_life",
@@ -280,7 +280,7 @@
   {
    "name": "reviews.xml",
    "url": "https://schoolwith.me/sitemaps/reviews.xml",
-   "urls": 8699,
+   "urls": 8698,
    "lastmod": 0,
    "param_urls": 0,
    "examples": [
@@ -292,7 +292,7 @@
   {
    "name": "columns.xml",
    "url": "https://schoolwith.me/sitemaps/columns.xml",
-   "urls": 2098,
+   "urls": 2094,
    "lastmod": 0,
    "param_urls": 0,
    "examples": [
