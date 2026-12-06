@@ -1,0 +1,136 @@
+{
+ "date": "2026-12-06",
+ "summary": {
+  "total_urls": 14079,
+  "checked_today": 201,
+  "errors_today": 58,
+  "aborted": true,
+  "changed_today": 11,
+  "counts": {
+   "indexed": 11929,
+   "discovered_not_indexed": 1135,
+   "unknown_to_google": 700,
+   "dup_google_chose_different": 1,
+   "crawled_not_indexed": 190,
+   "not_found": 5,
+   "excluded_noindex": 5,
+   "alternate_canonical": 114
+  },
+  "problem_total": 1326,
+  "unchecked": 0,
+  "unknown_coverage_states": [],
+  "generated_at": "2026-12-06T02:50:41+00:00"
+ },
+ "changes": [
+  {
+   "url": "https://schoolwith.me/columns/33871",
+   "group": "コラム",
+   "from": "unchecked",
+   "to": "indexed",
+   "coverage_raw": "送信して登録されました",
+   "google_canonical": "https://schoolwith.me/columns/33871",
+   "user_canonical": "https://schoolwith.me/columns/33871",
+   "last_crawl_time": "2026-12-05T00:52:59Z"
+  },
+  {
+   "url": "https://schoolwith.me/columns/33872",
+   "group": "コラム",
+   "from": "unchecked",
+   "to": "indexed",
+   "coverage_raw": "送信して登録されました",
+   "google_canonical": "https://schoolwith.me/columns/33872",
+   "user_canonical": "https://schoolwith.me/columns/33872",
+   "last_crawl_time": "2026-12-05T01:04:04Z"
+  },
+  {
+   "url": "https://schoolwith.me/columns/33873",
+   "group": "コラム",
+   "from": "unchecked",
+   "to": "indexed",
+   "coverage_raw": "送信して登録されました",
+   "google_canonical": "https://schoolwith.me/columns/33873",
+   "user_canonical": "https://schoolwith.me/columns/33873",
+   "last_crawl_time": "2026-12-05T01:04:03Z"
+  },
+  {
+   "url": "https://schoolwith.me/reviews/40973",
+   "group": "口コミ",
+   "from": "unknown_to_google",
+   "to": "discovered_not_indexed",
+   "coverage_raw": "検出 - インデックス未登録",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/40983",
+   "group": "口コミ",
+   "from": "discovered_not_indexed",
+   "to": "unknown_to_google",
+   "coverage_raw": "URL が Google に認識されていません",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/40986",
+   "group": "口コミ",
+   "from": "discovered_not_indexed",
+   "to": "unknown_to_google",
+   "coverage_raw": "URL が Google に認識されていません",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/40987",
+   "group": "口コミ",
+   "from": "unknown_to_google",
+   "to": "discovered_not_indexed",
+   "coverage_raw": "検出 - インデックス未登録",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/41109",
+   "group": "口コミ",
+   "from": "discovered_not_indexed",
+   "to": "unknown_to_google",
+   "coverage_raw": "URL が Google に認識されていません",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/41172",
+   "group": "口コミ",
+   "from": "discovered_not_indexed",
+   "to": "unknown_to_google",
+   "coverage_raw": "URL が Google に認識されていません",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/45913",
+   "group": "口コミ",
+   "from": "unchecked",
+   "to": "indexed",
+   "coverage_raw": "送信して登録されました",
+   "google_canonical": "https://schoolwith.me/reviews/45913",
+   "user_canonical": "https://schoolwith.me/reviews/45913",
+   "last_crawl_time": "2026-12-05T06:18:12Z"
+  },
+  {
+   "url": "https://schoolwith.me/reviews/45914",
+   "group": "口コミ",
+   "from": "unchecked",
+   "to": "unknown_to_google",
+   "coverage_raw": "URL が Google に認識されていません",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  }
+ ]
+}
