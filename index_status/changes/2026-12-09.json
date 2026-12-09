@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-09",
+ "summary": {
+  "total_urls": 14031,
+  "checked_today": 201,
+  "errors_today": 58,
+  "aborted": true,
+  "changed_today": 1,
+  "counts": {
+   "indexed": 11894,
+   "discovered_not_indexed": 1102,
+   "unknown_to_google": 719,
+   "dup_google_chose_different": 1,
+   "crawled_not_indexed": 191,
+   "not_found": 5,
+   "excluded_noindex": 5,
+   "alternate_canonical": 114
+  },
+  "problem_total": 1294,
+  "unchecked": 0,
+  "unknown_coverage_states": [],
+  "generated_at": "2026-12-09T06:14:57+00:00"
+ },
+ "changes": [
+  {
+   "url": "https://schoolwith.me/reviews/45917",
+   "group": "口コミ",
+   "from": "unchecked",
+   "to": "indexed",
+   "coverage_raw": "送信して登録されました",
+   "google_canonical": "https://schoolwith.me/reviews/45917",
+   "user_canonical": "https://schoolwith.me/reviews/45917",
+   "last_crawl_time": "2026-12-08T19:19:21Z"
+  }
+ ]
+}
