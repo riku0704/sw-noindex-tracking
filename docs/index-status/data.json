@@ -1,11 +1,11 @@
 {
- "run_date": "2026-12-11",
- "generated_at": "2026-12-11T11:13:30+00:00",
- "total_urls": 14079,
- "indexed": 11936,
- "indexed_delta": 36,
- "problem_total": 1225,
- "problem_delta": -49,
+ "run_date": "2026-12-12",
+ "generated_at": "2026-12-12T11:34:12+00:00",
+ "total_urls": 14080,
+ "indexed": 11941,
+ "indexed_delta": 5,
+ "problem_total": 1251,
+ "problem_delta": 26,
  "unchecked": 0,
  "checked_today": 1800,
  "errors_today": 0,
@@ -13,9 +13,9 @@
  "oldest_checked_at": "2026-11-24",
  "changes": [
   {
-   "url": "https://schoolwith.me/category/schools/campaign/country_id:8/area_id:8008",
-   "group": "カテゴリ",
-   "from": "unchecked",
+   "url": "https://schoolwith.me/applications/a_complete/1",
+   "group": "その他",
+   "from": "discovered_not_indexed",
    "to": "unknown_to_google",
    "coverage_raw": "URL が Google に認識されていません",
    "google_canonical": "",
@@ -23,537 +23,17 @@
    "last_crawl_time": ""
   },
   {
-   "url": "https://schoolwith.me/category/schools/english",
-   "group": "カテゴリ",
-   "from": "unchecked",
-   "to": "indexed",
-   "coverage_raw": "送信して登録されました",
-   "google_canonical": "https://schoolwith.me/category/schools/english",
-   "user_canonical": "https://schoolwith.me/category/schools/english",
-   "last_crawl_time": "2026-09-20T09:14:29Z"
-  },
-  {
-   "url": "https://schoolwith.me/category/schools/english/country_id:1",
-   "group": "カテゴリ",
-   "from": "unchecked",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
+   "url": "https://schoolwith.me/users/register",
+   "group": "その他",
+   "from": "unknown_to_google",
+   "to": "discovered_not_indexed",
+   "coverage_raw": "検出 - インデックス未登録",
    "google_canonical": "",
    "user_canonical": "",
    "last_crawl_time": ""
   },
   {
-   "url": "https://schoolwith.me/category/schools/english/country_id:1/area_id:1",
-   "group": "カテゴリ",
-   "from": "unchecked",
-   "to": "indexed",
-   "coverage_raw": "送信して登録されました",
-   "google_canonical": "https://schoolwith.me/category/schools/english/country_id:1/area_id:1",
-   "user_canonical": "https://schoolwith.me/category/schools/english/country_id:1/area_id:1",
-   "last_crawl_time": "2026-09-02T10:47:45Z"
-  },
-  {
-   "url": "https://schoolwith.me/category/schools/english/country_id:1/area_id:3",
-   "group": "カテゴリ",
-   "from": "unchecked",
-   "to": "indexed",
-   "coverage_raw": "送信して登録されました",
-   "google_canonical": "https://schoolwith.me/category/schools/english/country_id:1/area_id:3",
-   "user_canonical": "https://schoolwith.me/category/schools/english/country_id:1/area_id:3",
-   "last_crawl_time": "2026-10-21T03:14:26Z"
-  },
-  {
-   "url": "https://schoolwith.me/category/schools/facility",
-   "group": "カテゴリ",
-   "from": "unchecked",
-   "to": "indexed",
-   "coverage_raw": "送信して登録されました",
-   "google_canonical": "https://schoolwith.me/category/schools/facility",
-   "user_canonical": "https://schoolwith.me/category/schools/facility",
-   "last_crawl_time": "2026-10-13T15:14:12Z"
-  },
-  {
-   "url": "https://schoolwith.me/category/schools/facility/country_id:1",
-   "group": "カテゴリ",
-   "from": "unchecked",
-   "to": "indexed",
-   "coverage_raw": "送信して登録されました",
-   "google_canonical": "https://schoolwith.me/category/schools/facility/country_id:1",
-   "user_canonical": "https://schoolwith.me/category/schools/facility/country_id:1",
-   "last_crawl_time": "2026-11-10T05:14:12Z"
-  },
-  {
-   "url": "https://schoolwith.me/category/schools/facility/country_id:1/area_id:1",
-   "group": "カテゴリ",
-   "from": "unchecked",
-   "to": "indexed",
-   "coverage_raw": "送信して登録されました",
-   "google_canonical": "https://schoolwith.me/category/schools/facility/country_id:1/area_id:1",
-   "user_canonical": "https://schoolwith.me/category/schools/facility/country_id:1/area_id:1",
-   "last_crawl_time": "2026-11-19T18:05:59Z"
-  },
-  {
-   "url": "https://schoolwith.me/category/schools/facility/country_id:1/area_id:14",
-   "group": "カテゴリ",
-   "from": "unchecked",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/category/schools/facility/country_id:1/area_id:2",
-   "group": "カテゴリ",
-   "from": "unchecked",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/category/schools/facility/country_id:1/area_id:3",
-   "group": "カテゴリ",
-   "from": "unchecked",
-   "to": "indexed",
-   "coverage_raw": "送信して登録されました",
-   "google_canonical": "https://schoolwith.me/category/schools/facility/country_id:1/area_id:3",
-   "user_canonical": "https://schoolwith.me/category/schools/facility/country_id:1/area_id:3",
-   "last_crawl_time": "2026-10-21T01:09:40Z"
-  },
-  {
-   "url": "https://schoolwith.me/category/schools/facility/country_id:2",
-   "group": "カテゴリ",
-   "from": "unchecked",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/category/schools/facility/country_id:2/area_id:2002",
-   "group": "カテゴリ",
-   "from": "unchecked",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/category/schools/facility/country_id:2/area_id:2003",
-   "group": "カテゴリ",
-   "from": "unchecked",
-   "to": "indexed",
-   "coverage_raw": "送信して登録されました",
-   "google_canonical": "https://schoolwith.me/category/schools/facility/country_id:2/area_id:2003",
-   "user_canonical": "https://schoolwith.me/category/schools/facility/country_id:2/area_id:2003",
-   "last_crawl_time": "2026-09-16T10:52:31Z"
-  },
-  {
-   "url": "https://schoolwith.me/category/schools/facility/country_id:2/area_id:2005",
-   "group": "カテゴリ",
-   "from": "unchecked",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/category/schools/facility/country_id:2/area_id:2006",
-   "group": "カテゴリ",
-   "from": "unchecked",
-   "to": "indexed",
-   "coverage_raw": "送信して登録されました",
-   "google_canonical": "https://schoolwith.me/category/schools/facility/country_id:2/area_id:2006",
-   "user_canonical": "https://schoolwith.me/category/schools/facility/country_id:2/area_id:2006",
-   "last_crawl_time": "2026-08-23T11:29:24Z"
-  },
-  {
-   "url": "https://schoolwith.me/category/schools/facility/country_id:2/area_id:2007",
-   "group": "カテゴリ",
-   "from": "unchecked",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/category/schools/facility/country_id:2/area_id:2009",
-   "group": "カテゴリ",
-   "from": "unchecked",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/category/schools/facility/country_id:3",
-   "group": "カテゴリ",
-   "from": "unchecked",
-   "to": "indexed",
-   "coverage_raw": "送信して登録されました",
-   "google_canonical": "https://schoolwith.me/category/schools/facility/country_id:3",
-   "user_canonical": "https://schoolwith.me/category/schools/facility/country_id:3",
-   "last_crawl_time": "2026-12-06T16:50:03Z"
-  },
-  {
-   "url": "https://schoolwith.me/category/schools/facility/country_id:3/area_id:3001",
-   "group": "カテゴリ",
-   "from": "unchecked",
-   "to": "indexed",
-   "coverage_raw": "送信して登録されました",
-   "google_canonical": "https://schoolwith.me/category/schools/facility/country_id:3/area_id:3001",
-   "user_canonical": "https://schoolwith.me/category/schools/facility/country_id:3/area_id:3001",
-   "last_crawl_time": "2026-10-15T09:58:04Z"
-  },
-  {
-   "url": "https://schoolwith.me/category/schools/facility/country_id:3/area_id:3002",
-   "group": "カテゴリ",
-   "from": "unchecked",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/category/schools/facility/country_id:3/area_id:3003",
-   "group": "カテゴリ",
-   "from": "unchecked",
-   "to": "indexed",
-   "coverage_raw": "送信して登録されました",
-   "google_canonical": "https://schoolwith.me/category/schools/facility/country_id:3/area_id:3003",
-   "user_canonical": "https://schoolwith.me/category/schools/facility/country_id:3/area_id:3003",
-   "last_crawl_time": "2026-11-04T05:15:01Z"
-  },
-  {
-   "url": "https://schoolwith.me/category/schools/facility/country_id:3/area_id:3004",
-   "group": "カテゴリ",
-   "from": "unchecked",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/category/schools/facility/country_id:3/area_id:3005",
-   "group": "カテゴリ",
-   "from": "unchecked",
-   "to": "indexed",
-   "coverage_raw": "送信して登録されました",
-   "google_canonical": "https://schoolwith.me/category/schools/facility/country_id:3/area_id:3005",
-   "user_canonical": "https://schoolwith.me/category/schools/facility/country_id:3/area_id:3005",
-   "last_crawl_time": "2026-08-23T05:19:24Z"
-  },
-  {
-   "url": "https://schoolwith.me/category/schools/facility/country_id:4",
-   "group": "カテゴリ",
-   "from": "unchecked",
-   "to": "indexed",
-   "coverage_raw": "送信して登録されました",
-   "google_canonical": "https://schoolwith.me/category/schools/facility/country_id:4",
-   "user_canonical": "https://schoolwith.me/category/schools/facility/country_id:4",
-   "last_crawl_time": "2026-10-19T20:28:44Z"
-  },
-  {
-   "url": "https://schoolwith.me/category/schools/facility/country_id:4/area_id:4001",
-   "group": "カテゴリ",
-   "from": "unchecked",
-   "to": "indexed",
-   "coverage_raw": "送信して登録されました",
-   "google_canonical": "https://schoolwith.me/category/schools/facility/country_id:4/area_id:4001",
-   "user_canonical": "https://schoolwith.me/category/schools/facility/country_id:4/area_id:4001",
-   "last_crawl_time": "2026-09-25T16:28:52Z"
-  },
-  {
-   "url": "https://schoolwith.me/category/schools/facility/country_id:4/area_id:4002",
-   "group": "カテゴリ",
-   "from": "unchecked",
-   "to": "indexed",
-   "coverage_raw": "送信して登録されました",
-   "google_canonical": "https://schoolwith.me/category/schools/facility/country_id:4/area_id:4002",
-   "user_canonical": "https://schoolwith.me/category/schools/facility/country_id:4/area_id:4002",
-   "last_crawl_time": "2026-09-19T13:42:20Z"
-  },
-  {
-   "url": "https://schoolwith.me/category/schools/facility/country_id:4/area_id:4003",
-   "group": "カテゴリ",
-   "from": "unchecked",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/category/schools/facility/country_id:4/area_id:4004",
-   "group": "カテゴリ",
-   "from": "unchecked",
-   "to": "indexed",
-   "coverage_raw": "送信して登録されました",
-   "google_canonical": "https://schoolwith.me/category/schools/facility/country_id:4/area_id:4004",
-   "user_canonical": "https://schoolwith.me/category/schools/facility/country_id:4/area_id:4004",
-   "last_crawl_time": "2026-08-08T22:12:10Z"
-  },
-  {
-   "url": "https://schoolwith.me/category/schools/facility/country_id:4/area_id:4005",
-   "group": "カテゴリ",
-   "from": "unchecked",
-   "to": "indexed",
-   "coverage_raw": "送信して登録されました",
-   "google_canonical": "https://schoolwith.me/category/schools/facility/country_id:4/area_id:4005",
-   "user_canonical": "https://schoolwith.me/category/schools/facility/country_id:4/area_id:4005",
-   "last_crawl_time": "2026-08-23T04:10:22Z"
-  },
-  {
-   "url": "https://schoolwith.me/category/schools/facility/country_id:4/area_id:4006",
-   "group": "カテゴリ",
-   "from": "unchecked",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/category/schools/facility/country_id:4/area_id:4007",
-   "group": "カテゴリ",
-   "from": "unchecked",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/category/schools/facility/country_id:4/area_id:4011",
-   "group": "カテゴリ",
-   "from": "unchecked",
-   "to": "indexed",
-   "coverage_raw": "送信して登録されました",
-   "google_canonical": "https://schoolwith.me/category/schools/facility/country_id:4/area_id:4011",
-   "user_canonical": "https://schoolwith.me/category/schools/facility/country_id:4/area_id:4011",
-   "last_crawl_time": "2026-08-14T19:45:11Z"
-  },
-  {
-   "url": "https://schoolwith.me/category/schools/facility/country_id:4/area_id:4012",
-   "group": "カテゴリ",
-   "from": "unchecked",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/category/schools/facility/country_id:5",
-   "group": "カテゴリ",
-   "from": "unchecked",
-   "to": "indexed",
-   "coverage_raw": "送信して登録されました",
-   "google_canonical": "https://schoolwith.me/category/schools/facility/country_id:5",
-   "user_canonical": "https://schoolwith.me/category/schools/facility/country_id:5",
-   "last_crawl_time": "2026-12-09T20:28:37Z"
-  },
-  {
-   "url": "https://schoolwith.me/category/schools/facility/country_id:5/area_id:5001",
-   "group": "カテゴリ",
-   "from": "unchecked",
-   "to": "indexed",
-   "coverage_raw": "送信して登録されました",
-   "google_canonical": "https://schoolwith.me/category/schools/facility/country_id:5/area_id:5001",
-   "user_canonical": "https://schoolwith.me/category/schools/facility/country_id:5/area_id:5001",
-   "last_crawl_time": "2026-11-05T14:27:43Z"
-  },
-  {
-   "url": "https://schoolwith.me/category/schools/facility/country_id:5/area_id:5002",
-   "group": "カテゴリ",
-   "from": "unchecked",
-   "to": "indexed",
-   "coverage_raw": "送信して登録されました",
-   "google_canonical": "https://schoolwith.me/category/schools/facility/country_id:5/area_id:5002",
-   "user_canonical": "https://schoolwith.me/category/schools/facility/country_id:5/area_id:5002",
-   "last_crawl_time": "2026-10-21T21:24:48Z"
-  },
-  {
-   "url": "https://schoolwith.me/category/schools/facility/country_id:5/area_id:5003",
-   "group": "カテゴリ",
-   "from": "unchecked",
-   "to": "indexed",
-   "coverage_raw": "送信して登録されました",
-   "google_canonical": "https://schoolwith.me/category/schools/facility/country_id:5/area_id:5003",
-   "user_canonical": "https://schoolwith.me/category/schools/facility/country_id:5/area_id:5003",
-   "last_crawl_time": "2026-08-22T19:39:31Z"
-  },
-  {
-   "url": "https://schoolwith.me/category/schools/facility/country_id:5/area_id:5004",
-   "group": "カテゴリ",
-   "from": "unchecked",
-   "to": "indexed",
-   "coverage_raw": "送信して登録されました",
-   "google_canonical": "https://schoolwith.me/category/schools/facility/country_id:5/area_id:5004",
-   "user_canonical": "https://schoolwith.me/category/schools/facility/country_id:5/area_id:5004",
-   "last_crawl_time": "2026-11-19T17:55:40Z"
-  },
-  {
-   "url": "https://schoolwith.me/category/schools/facility/country_id:5/area_id:5006",
-   "group": "カテゴリ",
-   "from": "unchecked",
-   "to": "indexed",
-   "coverage_raw": "送信して登録されました",
-   "google_canonical": "https://schoolwith.me/category/schools/facility/country_id:5/area_id:5006",
-   "user_canonical": "https://schoolwith.me/category/schools/facility/country_id:5/area_id:5006",
-   "last_crawl_time": "2026-09-26T01:04:31Z"
-  },
-  {
-   "url": "https://schoolwith.me/category/schools/facility/country_id:5/area_id:5007",
-   "group": "カテゴリ",
-   "from": "unchecked",
-   "to": "indexed",
-   "coverage_raw": "送信して登録されました",
-   "google_canonical": "https://schoolwith.me/category/schools/facility/country_id:5/area_id:5007",
-   "user_canonical": "https://schoolwith.me/category/schools/facility/country_id:5/area_id:5007",
-   "last_crawl_time": "2026-10-20T02:25:26Z"
-  },
-  {
-   "url": "https://schoolwith.me/category/schools/facility/country_id:5/area_id:5021",
-   "group": "カテゴリ",
-   "from": "unchecked",
-   "to": "indexed",
-   "coverage_raw": "送信して登録されました",
-   "google_canonical": "https://schoolwith.me/category/schools/facility/country_id:5/area_id:5021",
-   "user_canonical": "https://schoolwith.me/category/schools/facility/country_id:5/area_id:5021",
-   "last_crawl_time": "2026-11-11T06:00:57Z"
-  },
-  {
-   "url": "https://schoolwith.me/category/schools/facility/country_id:6",
-   "group": "カテゴリ",
-   "from": "unchecked",
-   "to": "indexed",
-   "coverage_raw": "送信して登録されました",
-   "google_canonical": "https://schoolwith.me/category/schools/facility/country_id:6",
-   "user_canonical": "https://schoolwith.me/category/schools/facility/country_id:6",
-   "last_crawl_time": "2026-11-20T07:40:26Z"
-  },
-  {
-   "url": "https://schoolwith.me/category/schools/facility/country_id:6/area_id:6001",
-   "group": "カテゴリ",
-   "from": "unchecked",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/category/schools/facility/country_id:6/area_id:6002",
-   "group": "カテゴリ",
-   "from": "unchecked",
-   "to": "indexed",
-   "coverage_raw": "送信して登録されました",
-   "google_canonical": "https://schoolwith.me/category/schools/facility/country_id:6/area_id:6002",
-   "user_canonical": "https://schoolwith.me/category/schools/facility/country_id:6/area_id:6002",
-   "last_crawl_time": "2026-11-03T19:36:16Z"
-  },
-  {
-   "url": "https://schoolwith.me/category/schools/facility/country_id:6/area_id:6004",
-   "group": "カテゴリ",
-   "from": "unchecked",
-   "to": "indexed",
-   "coverage_raw": "送信して登録されました",
-   "google_canonical": "https://schoolwith.me/category/schools/facility/country_id:6/area_id:6004",
-   "user_canonical": "https://schoolwith.me/category/schools/facility/country_id:6/area_id:6004",
-   "last_crawl_time": "2026-09-29T05:01:10Z"
-  },
-  {
-   "url": "https://schoolwith.me/category/schools/facility/country_id:7",
-   "group": "カテゴリ",
-   "from": "unchecked",
-   "to": "indexed",
-   "coverage_raw": "送信して登録されました",
-   "google_canonical": "https://schoolwith.me/category/schools/facility/country_id:7",
-   "user_canonical": "https://schoolwith.me/category/schools/facility/country_id:7",
-   "last_crawl_time": "2026-11-27T08:30:30Z"
-  },
-  {
-   "url": "https://schoolwith.me/category/schools/facility/country_id:7/area_id:7001",
-   "group": "カテゴリ",
-   "from": "unchecked",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/category/schools/facility/country_id:7/area_id:7002",
-   "group": "カテゴリ",
-   "from": "unchecked",
-   "to": "indexed",
-   "coverage_raw": "送信して登録されました",
-   "google_canonical": "https://schoolwith.me/category/schools/facility/country_id:7/area_id:7002",
-   "user_canonical": "https://schoolwith.me/category/schools/facility/country_id:7/area_id:7002",
-   "last_crawl_time": "2026-12-07T02:35:51Z"
-  },
-  {
-   "url": "https://schoolwith.me/category/schools/facility/country_id:8",
-   "group": "カテゴリ",
-   "from": "unchecked",
-   "to": "indexed",
-   "coverage_raw": "送信して登録されました",
-   "google_canonical": "https://schoolwith.me/category/schools/facility/country_id:8",
-   "user_canonical": "https://schoolwith.me/category/schools/facility/country_id:8",
-   "last_crawl_time": "2026-10-19T16:26:39Z"
-  },
-  {
-   "url": "https://schoolwith.me/category/schools/facility/country_id:8/area_id:8001",
-   "group": "カテゴリ",
-   "from": "unchecked",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/category/schools/non_japanese/country_id:1",
-   "group": "カテゴリ",
-   "from": "unchecked",
-   "to": "indexed",
-   "coverage_raw": "送信して登録されました",
-   "google_canonical": "https://schoolwith.me/category/schools/non_japanese/country_id:1",
-   "user_canonical": "https://schoolwith.me/category/schools/non_japanese/country_id:1",
-   "last_crawl_time": "2026-11-09T21:52:11Z"
-  },
-  {
-   "url": "https://schoolwith.me/category/schools/non_japanese/country_id:1/area_id:1",
-   "group": "カテゴリ",
-   "from": "unchecked",
-   "to": "indexed",
-   "coverage_raw": "送信して登録されました",
-   "google_canonical": "https://schoolwith.me/category/schools/non_japanese/country_id:1/area_id:1",
-   "user_canonical": "https://schoolwith.me/category/schools/non_japanese/country_id:1/area_id:1",
-   "last_crawl_time": "2026-10-02T20:36:47Z"
-  },
-  {
-   "url": "https://schoolwith.me/category/schools/non_japanese/country_id:1/area_id:3",
-   "group": "カテゴリ",
-   "from": "unchecked",
-   "to": "indexed",
-   "coverage_raw": "送信して登録されました",
-   "google_canonical": "https://schoolwith.me/category/schools/non_japanese/country_id:1/area_id:3",
-   "user_canonical": "https://schoolwith.me/category/schools/non_japanese/country_id:1/area_id:3",
-   "last_crawl_time": "2026-08-22T20:04:38Z"
-  },
-  {
-   "url": "https://schoolwith.me/schools/30227",
+   "url": "https://schoolwith.me/schools/photo_movie/photo/30030",
    "group": "スクール",
    "from": "discovered_not_indexed",
    "to": "unknown_to_google",
@@ -563,17 +43,17 @@
    "last_crawl_time": ""
   },
   {
-   "url": "https://schoolwith.me/schools/40202",
+   "url": "https://schoolwith.me/schools/photo_movie/photo/30031",
    "group": "スクール",
-   "from": "discovered_not_indexed",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
+   "from": "alternate_canonical",
+   "to": "indexed",
+   "coverage_raw": "送信して登録されました",
+   "google_canonical": "https://schoolwith.me/schools/photo_movie/photo/30031",
+   "user_canonical": "https://schoolwith.me/schools/30031",
+   "last_crawl_time": "2026-09-15T14:37:58Z"
   },
   {
-   "url": "https://schoolwith.me/schools/curriculum/40202",
+   "url": "https://schoolwith.me/schools/photo_movie/photo/30066",
    "group": "スクール",
    "from": "unknown_to_google",
    "to": "discovered_not_indexed",
@@ -583,117 +63,7 @@
    "last_crawl_time": ""
   },
   {
-   "url": "https://schoolwith.me/schools/curriculum/60005",
-   "group": "スクール",
-   "from": "discovered_not_indexed",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/11",
-   "group": "スクール",
-   "from": "discovered_not_indexed",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/115",
-   "group": "スクール",
-   "from": "discovered_not_indexed",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/142",
-   "group": "スクール",
-   "from": "discovered_not_indexed",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/167",
-   "group": "スクール",
-   "from": "discovered_not_indexed",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/171",
-   "group": "スクール",
-   "from": "discovered_not_indexed",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/175",
-   "group": "スクール",
-   "from": "discovered_not_indexed",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/184",
-   "group": "スクール",
-   "from": "discovered_not_indexed",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/19",
-   "group": "スクール",
-   "from": "discovered_not_indexed",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/190018",
-   "group": "スクール",
-   "from": "discovered_not_indexed",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/193",
-   "group": "スクール",
-   "from": "discovered_not_indexed",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/20010",
+   "url": "https://schoolwith.me/schools/photo_movie/photo/30073",
    "group": "スクール",
    "from": "unknown_to_google",
    "to": "discovered_not_indexed",
@@ -703,7 +73,27 @@
    "last_crawl_time": ""
   },
   {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/20100",
+   "url": "https://schoolwith.me/schools/photo_movie/photo/30227",
+   "group": "スクール",
+   "from": "discovered_not_indexed",
+   "to": "unknown_to_google",
+   "coverage_raw": "URL が Google に認識されていません",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/schools/photo_movie/photo/40009",
+   "group": "スクール",
+   "from": "discovered_not_indexed",
+   "to": "unknown_to_google",
+   "coverage_raw": "URL が Google に認識されていません",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/schools/photo_movie/photo/40010",
    "group": "スクール",
    "from": "unknown_to_google",
    "to": "discovered_not_indexed",
@@ -713,7 +103,7 @@
    "last_crawl_time": ""
   },
   {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/20116",
+   "url": "https://schoolwith.me/schools/photo_movie/photo/40027",
    "group": "スクール",
    "from": "discovered_not_indexed",
    "to": "unknown_to_google",
@@ -723,7 +113,7 @@
    "last_crawl_time": ""
   },
   {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/20123",
+   "url": "https://schoolwith.me/schools/photo_movie/photo/40057",
    "group": "スクール",
    "from": "unknown_to_google",
    "to": "discovered_not_indexed",
@@ -733,57 +123,7 @@
    "last_crawl_time": ""
   },
   {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/20177",
-   "group": "スクール",
-   "from": "discovered_not_indexed",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/20194",
-   "group": "スクール",
-   "from": "discovered_not_indexed",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/20211",
-   "group": "スクール",
-   "from": "discovered_not_indexed",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/20236",
-   "group": "スクール",
-   "from": "discovered_not_indexed",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/20242",
-   "group": "スクール",
-   "from": "discovered_not_indexed",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/20245",
+   "url": "https://schoolwith.me/schools/photo_movie/photo/40059",
    "group": "スクール",
    "from": "unknown_to_google",
    "to": "discovered_not_indexed",
@@ -793,77 +133,77 @@
    "last_crawl_time": ""
   },
   {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/20246",
-   "group": "スクール",
-   "from": "discovered_not_indexed",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/208",
-   "group": "スクール",
-   "from": "discovered_not_indexed",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/20806",
-   "group": "スクール",
-   "from": "discovered_not_indexed",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/210005",
-   "group": "スクール",
-   "from": "discovered_not_indexed",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/218",
-   "group": "スクール",
-   "from": "discovered_not_indexed",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/220",
-   "group": "スクール",
-   "from": "discovered_not_indexed",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/223",
+   "url": "https://schoolwith.me/schools/photo_movie/photo/40087",
    "group": "スクール",
    "from": "unknown_to_google",
-   "to": "alternate_canonical",
-   "coverage_raw": "代替ページ（適切な canonical タグあり）",
-   "google_canonical": "https://schoolwith.me/schools/223",
-   "user_canonical": "https://schoolwith.me/schools/223",
-   "last_crawl_time": "2026-12-09T22:08:52Z"
+   "to": "discovered_not_indexed",
+   "coverage_raw": "検出 - インデックス未登録",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
   },
   {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/226",
+   "url": "https://schoolwith.me/schools/photo_movie/photo/40088",
+   "group": "スクール",
+   "from": "unknown_to_google",
+   "to": "discovered_not_indexed",
+   "coverage_raw": "検出 - インデックス未登録",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/schools/photo_movie/photo/40097",
+   "group": "スクール",
+   "from": "unknown_to_google",
+   "to": "discovered_not_indexed",
+   "coverage_raw": "検出 - インデックス未登録",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/schools/photo_movie/photo/40364",
+   "group": "スクール",
+   "from": "unknown_to_google",
+   "to": "discovered_not_indexed",
+   "coverage_raw": "検出 - インデックス未登録",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/schools/photo_movie/photo/40365",
+   "group": "スクール",
+   "from": "unknown_to_google",
+   "to": "discovered_not_indexed",
+   "coverage_raw": "検出 - インデックス未登録",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/schools/photo_movie/photo/40373",
+   "group": "スクール",
+   "from": "unknown_to_google",
+   "to": "discovered_not_indexed",
+   "coverage_raw": "検出 - インデックス未登録",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/schools/photo_movie/photo/40376",
+   "group": "スクール",
+   "from": "alternate_canonical",
+   "to": "crawled_not_indexed",
+   "coverage_raw": "クロール済み - インデックス未登録",
+   "google_canonical": "https://schoolwith.me/schools/photo_movie/photo/40376",
+   "user_canonical": "https://schoolwith.me/schools/40376",
+   "last_crawl_time": "2026-06-01T14:26:19Z"
+  },
+  {
+   "url": "https://schoolwith.me/schools/photo_movie/photo/50002",
    "group": "スクール",
    "from": "discovered_not_indexed",
    "to": "unknown_to_google",
@@ -873,7 +213,7 @@
    "last_crawl_time": ""
   },
   {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/233",
+   "url": "https://schoolwith.me/schools/photo_movie/photo/50003",
    "group": "スクール",
    "from": "discovered_not_indexed",
    "to": "unknown_to_google",
@@ -883,27 +223,17 @@
    "last_crawl_time": ""
   },
   {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/236",
-   "group": "スクール",
-   "from": "discovered_not_indexed",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/240014",
+   "url": "https://schoolwith.me/schools/photo_movie/photo/50004",
    "group": "スクール",
    "from": "indexed",
    "to": "alternate_canonical",
    "coverage_raw": "代替ページ（適切な canonical タグあり）",
-   "google_canonical": "https://schoolwith.me/schools/240014",
-   "user_canonical": "https://schoolwith.me/schools/240014",
-   "last_crawl_time": "2026-12-01T20:23:37Z"
+   "google_canonical": "https://schoolwith.me/schools/photo_movie/photo/50004",
+   "user_canonical": "https://schoolwith.me/schools/50004",
+   "last_crawl_time": "2026-12-07T04:52:19Z"
   },
   {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/30029",
+   "url": "https://schoolwith.me/schools/photo_movie/photo/50007",
    "group": "スクール",
    "from": "unknown_to_google",
    "to": "discovered_not_indexed",
@@ -913,7 +243,7 @@
    "last_crawl_time": ""
   },
   {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/30031",
+   "url": "https://schoolwith.me/schools/photo_movie/photo/50020",
    "group": "スクール",
    "from": "discovered_not_indexed",
    "to": "unknown_to_google",
@@ -923,7 +253,27 @@
    "last_crawl_time": ""
   },
   {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/30062",
+   "url": "https://schoolwith.me/schools/photo_movie/photo/50037",
+   "group": "スクール",
+   "from": "discovered_not_indexed",
+   "to": "unknown_to_google",
+   "coverage_raw": "URL が Google に認識されていません",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/schools/photo_movie/photo/50062",
+   "group": "スクール",
+   "from": "discovered_not_indexed",
+   "to": "unknown_to_google",
+   "coverage_raw": "URL が Google に認識されていません",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/schools/photo_movie/photo/50083",
    "group": "スクール",
    "from": "unknown_to_google",
    "to": "discovered_not_indexed",
@@ -933,27 +283,7 @@
    "last_crawl_time": ""
   },
   {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/30067",
-   "group": "スクール",
-   "from": "discovered_not_indexed",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/30076",
-   "group": "スクール",
-   "from": "discovered_not_indexed",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/30101",
+   "url": "https://schoolwith.me/schools/photo_movie/photo/50084",
    "group": "スクール",
    "from": "unknown_to_google",
    "to": "discovered_not_indexed",
@@ -963,77 +293,7 @@
    "last_crawl_time": ""
   },
   {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/30339",
-   "group": "スクール",
-   "from": "discovered_not_indexed",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/4",
-   "group": "スクール",
-   "from": "discovered_not_indexed",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/40015",
-   "group": "スクール",
-   "from": "discovered_not_indexed",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/40016",
-   "group": "スクール",
-   "from": "discovered_not_indexed",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/40023",
-   "group": "スクール",
-   "from": "discovered_not_indexed",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/40025",
-   "group": "スクール",
-   "from": "discovered_not_indexed",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/40054",
-   "group": "スクール",
-   "from": "discovered_not_indexed",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/40057",
+   "url": "https://schoolwith.me/schools/photo_movie/photo/50337",
    "group": "スクール",
    "from": "unknown_to_google",
    "to": "discovered_not_indexed",
@@ -1043,17 +303,7 @@
    "last_crawl_time": ""
   },
   {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/40069",
-   "group": "スクール",
-   "from": "discovered_not_indexed",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/40097",
+   "url": "https://schoolwith.me/schools/photo_movie/photo/50352",
    "group": "スクール",
    "from": "unknown_to_google",
    "to": "discovered_not_indexed",
@@ -1063,187 +313,17 @@
    "last_crawl_time": ""
   },
   {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/40104",
-   "group": "スクール",
-   "from": "discovered_not_indexed",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/40116",
-   "group": "スクール",
-   "from": "discovered_not_indexed",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/40356",
-   "group": "スクール",
-   "from": "discovered_not_indexed",
-   "to": "alternate_canonical",
-   "coverage_raw": "代替ページ（適切な canonical タグあり）",
-   "google_canonical": "https://schoolwith.me/schools/40356",
-   "user_canonical": "https://schoolwith.me/schools/40356",
-   "last_crawl_time": "2026-12-09T09:42:45Z"
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/40363",
-   "group": "スクール",
-   "from": "unknown_to_google",
-   "to": "discovered_not_indexed",
-   "coverage_raw": "検出 - インデックス未登録",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/40364",
-   "group": "スクール",
-   "from": "discovered_not_indexed",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/40365",
-   "group": "スクール",
-   "from": "discovered_not_indexed",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/40374",
-   "group": "スクール",
-   "from": "discovered_not_indexed",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/40375",
-   "group": "スクール",
-   "from": "discovered_not_indexed",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/45",
-   "group": "スクール",
-   "from": "unknown_to_google",
-   "to": "discovered_not_indexed",
-   "coverage_raw": "検出 - インデックス未登録",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/50003",
-   "group": "スクール",
-   "from": "unknown_to_google",
-   "to": "discovered_not_indexed",
-   "coverage_raw": "検出 - インデックス未登録",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/50006",
-   "group": "スクール",
-   "from": "discovered_not_indexed",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/50011",
-   "group": "スクール",
-   "from": "unknown_to_google",
-   "to": "discovered_not_indexed",
-   "coverage_raw": "検出 - インデックス未登録",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/50014",
-   "group": "スクール",
-   "from": "discovered_not_indexed",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/50062",
-   "group": "スクール",
-   "from": "discovered_not_indexed",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/50071",
-   "group": "スクール",
-   "from": "discovered_not_indexed",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/50092",
-   "group": "スクール",
-   "from": "discovered_not_indexed",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/50105",
-   "group": "スクール",
-   "from": "discovered_not_indexed",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/50140",
+   "url": "https://schoolwith.me/schools/photo_movie/photo/70003",
    "group": "スクール",
    "from": "alternate_canonical",
    "to": "indexed",
    "coverage_raw": "送信して登録されました",
-   "google_canonical": "https://schoolwith.me/schools/photo_movie/movie/50140",
-   "user_canonical": "https://schoolwith.me/schools/50140",
-   "last_crawl_time": "2026-12-07T19:09:56Z"
+   "google_canonical": "https://schoolwith.me/schools/photo_movie/photo/70003",
+   "user_canonical": "https://schoolwith.me/schools/70003",
+   "last_crawl_time": "2026-11-26T20:13:55Z"
   },
   {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/50337",
+   "url": "https://schoolwith.me/schools/photo_movie/photo/70005",
    "group": "スクール",
    "from": "unknown_to_google",
    "to": "discovered_not_indexed",
@@ -1253,7 +333,7 @@
    "last_crawl_time": ""
   },
   {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/50360",
+   "url": "https://schoolwith.me/schools/photo_movie/photo/70046",
    "group": "スクール",
    "from": "discovered_not_indexed",
    "to": "unknown_to_google",
@@ -1263,7 +343,7 @@
    "last_crawl_time": ""
   },
   {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/50364",
+   "url": "https://schoolwith.me/schools/photo_movie/photo/70110",
    "group": "スクール",
    "from": "unknown_to_google",
    "to": "discovered_not_indexed",
@@ -1273,307 +353,7 @@
    "last_crawl_time": ""
   },
   {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/50379",
-   "group": "スクール",
-   "from": "discovered_not_indexed",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/50744",
-   "group": "スクール",
-   "from": "discovered_not_indexed",
-   "to": "alternate_canonical",
-   "coverage_raw": "代替ページ（適切な canonical タグあり）",
-   "google_canonical": "https://schoolwith.me/schools/50744",
-   "user_canonical": "https://schoolwith.me/schools/50744",
-   "last_crawl_time": "2026-12-10T19:30:41Z"
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/60004",
-   "group": "スクール",
-   "from": "discovered_not_indexed",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/60005",
-   "group": "スクール",
-   "from": "discovered_not_indexed",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/60013",
-   "group": "スクール",
-   "from": "unknown_to_google",
-   "to": "discovered_not_indexed",
-   "coverage_raw": "検出 - インデックス未登録",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/60023",
-   "group": "スクール",
-   "from": "unknown_to_google",
-   "to": "discovered_not_indexed",
-   "coverage_raw": "検出 - インデックス未登録",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/60249",
-   "group": "スクール",
-   "from": "unknown_to_google",
-   "to": "discovered_not_indexed",
-   "coverage_raw": "検出 - インデックス未登録",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/70001",
-   "group": "スクール",
-   "from": "unknown_to_google",
-   "to": "discovered_not_indexed",
-   "coverage_raw": "検出 - インデックス未登録",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/70002",
-   "group": "スクール",
-   "from": "discovered_not_indexed",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/70037",
-   "group": "スクール",
-   "from": "discovered_not_indexed",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/70046",
-   "group": "スクール",
-   "from": "discovered_not_indexed",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/70110",
-   "group": "スクール",
-   "from": "unknown_to_google",
-   "to": "discovered_not_indexed",
-   "coverage_raw": "検出 - インデックス未登録",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/70115",
-   "group": "スクール",
-   "from": "unknown_to_google",
-   "to": "discovered_not_indexed",
-   "coverage_raw": "検出 - インデックス未登録",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/80017",
-   "group": "スクール",
-   "from": "discovered_not_indexed",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/80020",
-   "group": "スクール",
-   "from": "discovered_not_indexed",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/88",
-   "group": "スクール",
-   "from": "unknown_to_google",
-   "to": "discovered_not_indexed",
-   "coverage_raw": "検出 - インデックス未登録",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/movie/89",
-   "group": "スクール",
-   "from": "discovered_not_indexed",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/photo/20010",
-   "group": "スクール",
-   "from": "unknown_to_google",
-   "to": "discovered_not_indexed",
-   "coverage_raw": "検出 - インデックス未登録",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/photo/20045",
-   "group": "スクール",
-   "from": "discovered_not_indexed",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/photo/20061",
-   "group": "スクール",
-   "from": "discovered_not_indexed",
-   "to": "indexed",
-   "coverage_raw": "送信して登録されました",
-   "google_canonical": "https://schoolwith.me/schools/photo_movie/photo/20061",
-   "user_canonical": "https://schoolwith.me/schools/20061",
-   "last_crawl_time": "2026-12-01T17:19:19Z"
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/photo/20091",
-   "group": "スクール",
-   "from": "discovered_not_indexed",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/photo/20116",
-   "group": "スクール",
-   "from": "unknown_to_google",
-   "to": "discovered_not_indexed",
-   "coverage_raw": "検出 - インデックス未登録",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/photo/20119",
-   "group": "スクール",
-   "from": "unknown_to_google",
-   "to": "discovered_not_indexed",
-   "coverage_raw": "検出 - インデックス未登録",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/photo/20123",
-   "group": "スクール",
-   "from": "discovered_not_indexed",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/photo/20177",
-   "group": "スクール",
-   "from": "discovered_not_indexed",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/photo/20212",
-   "group": "スクール",
-   "from": "unknown_to_google",
-   "to": "discovered_not_indexed",
-   "coverage_raw": "検出 - インデックス未登録",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/photo/20236",
-   "group": "スクール",
-   "from": "discovered_not_indexed",
-   "to": "alternate_canonical",
-   "coverage_raw": "代替ページ（適切な canonical タグあり）",
-   "google_canonical": "https://schoolwith.me/schools/20236",
-   "user_canonical": "https://schoolwith.me/schools/20236",
-   "last_crawl_time": "2026-12-07T20:16:10Z"
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/photo/20245",
-   "group": "スクール",
-   "from": "alternate_canonical",
-   "to": "indexed",
-   "coverage_raw": "送信して登録されました",
-   "google_canonical": "https://schoolwith.me/schools/photo_movie/photo/20245",
-   "user_canonical": "https://schoolwith.me/schools/20245",
-   "last_crawl_time": "2026-12-10T18:41:55Z"
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/photo/226",
-   "group": "スクール",
-   "from": "unknown_to_google",
-   "to": "discovered_not_indexed",
-   "coverage_raw": "検出 - インデックス未登録",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/photo/236",
-   "group": "スクール",
-   "from": "discovered_not_indexed",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/matchings?fbclid=fbclid",
+   "url": "https://schoolwith.me/users?src_user=school_bookmark",
    "group": "パラメータ付き",
    "from": "discovered_not_indexed",
    "to": "unknown_to_google",
@@ -1583,118 +363,28 @@
    "last_crawl_time": ""
   },
   {
-   "url": "https://schoolwith.me/help/103",
-   "group": "ヘルプ",
-   "from": "unknown_to_google",
-   "to": "discovered_not_indexed",
-   "coverage_raw": "検出 - インデックス未登録",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/help/14",
-   "group": "ヘルプ",
-   "from": "discovered_not_indexed",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/help/149",
-   "group": "ヘルプ",
-   "from": "discovered_not_indexed",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/help/155",
-   "group": "ヘルプ",
-   "from": "discovered_not_indexed",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/help/157",
-   "group": "ヘルプ",
-   "from": "unknown_to_google",
-   "to": "discovered_not_indexed",
-   "coverage_raw": "検出 - インデックス未登録",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/help/165",
-   "group": "ヘルプ",
-   "from": "discovered_not_indexed",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/help/175",
-   "group": "ヘルプ",
-   "from": "unknown_to_google",
-   "to": "discovered_not_indexed",
-   "coverage_raw": "検出 - インデックス未登録",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/help/18",
-   "group": "ヘルプ",
-   "from": "unknown_to_google",
-   "to": "discovered_not_indexed",
-   "coverage_raw": "検出 - インデックス未登録",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/help/190",
-   "group": "ヘルプ",
-   "from": "unknown_to_google",
-   "to": "discovered_not_indexed",
-   "coverage_raw": "検出 - インデックス未登録",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/help/205",
-   "group": "ヘルプ",
-   "from": "discovered_not_indexed",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/help/22",
-   "group": "ヘルプ",
-   "from": "discovered_not_indexed",
+   "url": "https://schoolwith.me/reviews/32758",
+   "group": "口コミ",
+   "from": "crawled_not_indexed",
    "to": "indexed",
    "coverage_raw": "送信して登録されました",
-   "google_canonical": "https://schoolwith.me/help/22",
-   "user_canonical": "https://schoolwith.me/help/22",
-   "last_crawl_time": "2026-12-10T09:25:32Z"
+   "google_canonical": "https://schoolwith.me/reviews/32758",
+   "user_canonical": "https://schoolwith.me/reviews/32758",
+   "last_crawl_time": "2026-12-12T08:25:52Z"
   },
   {
-   "url": "https://schoolwith.me/help/3",
-   "group": "ヘルプ",
+   "url": "https://schoolwith.me/reviews/32879",
+   "group": "口コミ",
+   "from": "crawled_not_indexed",
+   "to": "indexed",
+   "coverage_raw": "送信して登録されました",
+   "google_canonical": "https://schoolwith.me/reviews/32879",
+   "user_canonical": "https://schoolwith.me/reviews/32879",
+   "last_crawl_time": "2026-12-06T21:27:52Z"
+  },
+  {
+   "url": "https://schoolwith.me/reviews/32888",
+   "group": "口コミ",
    "from": "unknown_to_google",
    "to": "discovered_not_indexed",
    "coverage_raw": "検出 - インデックス未登録",
@@ -1703,28 +393,198 @@
    "last_crawl_time": ""
   },
   {
-   "url": "https://schoolwith.me/help/59",
-   "group": "ヘルプ",
+   "url": "https://schoolwith.me/reviews/32903",
+   "group": "口コミ",
+   "from": "unknown_to_google",
+   "to": "discovered_not_indexed",
+   "coverage_raw": "検出 - インデックス未登録",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/32975",
+   "group": "口コミ",
+   "from": "unknown_to_google",
+   "to": "discovered_not_indexed",
+   "coverage_raw": "検出 - インデックス未登録",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/33038",
+   "group": "口コミ",
+   "from": "unknown_to_google",
+   "to": "discovered_not_indexed",
+   "coverage_raw": "検出 - インデックス未登録",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/33070",
+   "group": "口コミ",
+   "from": "unknown_to_google",
+   "to": "discovered_not_indexed",
+   "coverage_raw": "検出 - インデックス未登録",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/33122",
+   "group": "口コミ",
+   "from": "unknown_to_google",
+   "to": "discovered_not_indexed",
+   "coverage_raw": "検出 - インデックス未登録",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/33139",
+   "group": "口コミ",
+   "from": "unknown_to_google",
+   "to": "indexed",
+   "coverage_raw": "送信して登録されました",
+   "google_canonical": "https://schoolwith.me/reviews/33139",
+   "user_canonical": "https://schoolwith.me/reviews/33139",
+   "last_crawl_time": "2026-12-05T05:22:41Z"
+  },
+  {
+   "url": "https://schoolwith.me/reviews/33141",
+   "group": "口コミ",
+   "from": "unknown_to_google",
+   "to": "discovered_not_indexed",
+   "coverage_raw": "検出 - インデックス未登録",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/33221",
+   "group": "口コミ",
+   "from": "unknown_to_google",
+   "to": "discovered_not_indexed",
+   "coverage_raw": "検出 - インデックス未登録",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/33225",
+   "group": "口コミ",
+   "from": "unknown_to_google",
+   "to": "discovered_not_indexed",
+   "coverage_raw": "検出 - インデックス未登録",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/33257",
+   "group": "口コミ",
+   "from": "discovered_not_indexed",
+   "to": "unknown_to_google",
+   "coverage_raw": "URL が Google に認識されていません",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/33287",
+   "group": "口コミ",
+   "from": "unknown_to_google",
+   "to": "discovered_not_indexed",
+   "coverage_raw": "検出 - インデックス未登録",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/33328",
+   "group": "口コミ",
+   "from": "unknown_to_google",
+   "to": "discovered_not_indexed",
+   "coverage_raw": "検出 - インデックス未登録",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/33359",
+   "group": "口コミ",
+   "from": "discovered_not_indexed",
+   "to": "unknown_to_google",
+   "coverage_raw": "URL が Google に認識されていません",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/33360",
+   "group": "口コミ",
+   "from": "unknown_to_google",
+   "to": "discovered_not_indexed",
+   "coverage_raw": "検出 - インデックス未登録",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/33403",
+   "group": "口コミ",
+   "from": "unknown_to_google",
+   "to": "discovered_not_indexed",
+   "coverage_raw": "検出 - インデックス未登録",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/33436",
+   "group": "口コミ",
+   "from": "unknown_to_google",
+   "to": "discovered_not_indexed",
+   "coverage_raw": "検出 - インデックス未登録",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/33450",
+   "group": "口コミ",
+   "from": "unknown_to_google",
+   "to": "discovered_not_indexed",
+   "coverage_raw": "検出 - インデックス未登録",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/33455",
+   "group": "口コミ",
+   "from": "discovered_not_indexed",
+   "to": "unknown_to_google",
+   "coverage_raw": "URL が Google に認識されていません",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/33579",
+   "group": "口コミ",
    "from": "indexed",
    "to": "crawled_not_indexed",
    "coverage_raw": "クロール済み - インデックス未登録",
-   "google_canonical": "https://schoolwith.me/help/59",
-   "user_canonical": "https://schoolwith.me/help/59",
-   "last_crawl_time": "2026-07-29T04:27:18Z"
+   "google_canonical": "https://schoolwith.me/reviews/33579",
+   "user_canonical": "https://schoolwith.me/reviews/33579",
+   "last_crawl_time": "2026-10-19T16:36:48Z"
   },
   {
-   "url": "https://schoolwith.me/help/63",
-   "group": "ヘルプ",
-   "from": "discovered_not_indexed",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/help/64",
-   "group": "ヘルプ",
+   "url": "https://schoolwith.me/reviews/33606",
+   "group": "口コミ",
    "from": "unknown_to_google",
    "to": "discovered_not_indexed",
    "coverage_raw": "検出 - インデックス未登録",
@@ -1733,8 +593,58 @@
    "last_crawl_time": ""
   },
   {
-   "url": "https://schoolwith.me/help/80",
-   "group": "ヘルプ",
+   "url": "https://schoolwith.me/reviews/33608",
+   "group": "口コミ",
+   "from": "unknown_to_google",
+   "to": "discovered_not_indexed",
+   "coverage_raw": "検出 - インデックス未登録",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/33681",
+   "group": "口コミ",
+   "from": "crawled_not_indexed",
+   "to": "indexed",
+   "coverage_raw": "送信して登録されました",
+   "google_canonical": "https://schoolwith.me/reviews/33681",
+   "user_canonical": "https://schoolwith.me/reviews/33681",
+   "last_crawl_time": "2026-12-02T15:20:01Z"
+  },
+  {
+   "url": "https://schoolwith.me/reviews/33709",
+   "group": "口コミ",
+   "from": "unknown_to_google",
+   "to": "discovered_not_indexed",
+   "coverage_raw": "検出 - インデックス未登録",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/33735",
+   "group": "口コミ",
+   "from": "unknown_to_google",
+   "to": "discovered_not_indexed",
+   "coverage_raw": "検出 - インデックス未登録",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/33751",
+   "group": "口コミ",
+   "from": "unknown_to_google",
+   "to": "discovered_not_indexed",
+   "coverage_raw": "検出 - インデックス未登録",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/33763",
+   "group": "口コミ",
    "from": "discovered_not_indexed",
    "to": "unknown_to_google",
    "coverage_raw": "URL が Google に認識されていません",
@@ -1743,47 +653,137 @@
    "last_crawl_time": ""
   },
   {
-   "url": "https://schoolwith.me/reviews/31453",
+   "url": "https://schoolwith.me/reviews/33782",
+   "group": "口コミ",
+   "from": "discovered_not_indexed",
+   "to": "indexed",
+   "coverage_raw": "送信して登録されました",
+   "google_canonical": "https://schoolwith.me/reviews/33782",
+   "user_canonical": "https://schoolwith.me/reviews/33782",
+   "last_crawl_time": "2026-12-06T07:55:21Z"
+  },
+  {
+   "url": "https://schoolwith.me/reviews/33844",
+   "group": "口コミ",
+   "from": "unknown_to_google",
+   "to": "discovered_not_indexed",
+   "coverage_raw": "検出 - インデックス未登録",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/33900",
+   "group": "口コミ",
+   "from": "unknown_to_google",
+   "to": "discovered_not_indexed",
+   "coverage_raw": "検出 - インデックス未登録",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/33927",
+   "group": "口コミ",
+   "from": "discovered_not_indexed",
+   "to": "unknown_to_google",
+   "coverage_raw": "URL が Google に認識されていません",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/33980",
+   "group": "口コミ",
+   "from": "discovered_not_indexed",
+   "to": "unknown_to_google",
+   "coverage_raw": "URL が Google に認識されていません",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/34157",
+   "group": "口コミ",
+   "from": "unknown_to_google",
+   "to": "discovered_not_indexed",
+   "coverage_raw": "検出 - インデックス未登録",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/34241",
+   "group": "口コミ",
+   "from": "unknown_to_google",
+   "to": "discovered_not_indexed",
+   "coverage_raw": "検出 - インデックス未登録",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/34244",
+   "group": "口コミ",
+   "from": "unknown_to_google",
+   "to": "discovered_not_indexed",
+   "coverage_raw": "検出 - インデックス未登録",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/34247",
+   "group": "口コミ",
+   "from": "crawled_not_indexed",
+   "to": "indexed",
+   "coverage_raw": "送信して登録されました",
+   "google_canonical": "https://schoolwith.me/reviews/34247",
+   "user_canonical": "https://schoolwith.me/reviews/34247",
+   "last_crawl_time": "2026-12-06T23:29:45Z"
+  },
+  {
+   "url": "https://schoolwith.me/reviews/34259",
    "group": "口コミ",
    "from": "indexed",
    "to": "crawled_not_indexed",
    "coverage_raw": "クロール済み - インデックス未登録",
-   "google_canonical": "https://schoolwith.me/reviews/31453",
-   "user_canonical": "https://schoolwith.me/reviews/31453",
-   "last_crawl_time": "2026-12-04T20:34:40Z"
+   "google_canonical": "https://schoolwith.me/reviews/34259",
+   "user_canonical": "https://schoolwith.me/reviews/34259",
+   "last_crawl_time": "2026-08-02T17:35:27Z"
   },
   {
-   "url": "https://schoolwith.me/reviews/31500",
+   "url": "https://schoolwith.me/reviews/34260",
    "group": "口コミ",
-   "from": "discovered_not_indexed",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
+   "from": "unknown_to_google",
+   "to": "discovered_not_indexed",
+   "coverage_raw": "検出 - インデックス未登録",
    "google_canonical": "",
    "user_canonical": "",
    "last_crawl_time": ""
   },
   {
-   "url": "https://schoolwith.me/reviews/31524",
+   "url": "https://schoolwith.me/reviews/34441",
    "group": "口コミ",
-   "from": "discovered_not_indexed",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
+   "from": "unknown_to_google",
+   "to": "discovered_not_indexed",
+   "coverage_raw": "検出 - インデックス未登録",
    "google_canonical": "",
    "user_canonical": "",
    "last_crawl_time": ""
   },
   {
-   "url": "https://schoolwith.me/reviews/31528",
+   "url": "https://schoolwith.me/reviews/34454",
    "group": "口コミ",
-   "from": "discovered_not_indexed",
+   "from": "crawled_not_indexed",
    "to": "indexed",
    "coverage_raw": "送信して登録されました",
-   "google_canonical": "https://schoolwith.me/reviews/31528",
-   "user_canonical": "https://schoolwith.me/reviews/31528",
-   "last_crawl_time": "2026-12-05T16:29:15Z"
+   "google_canonical": "https://schoolwith.me/reviews/34454",
+   "user_canonical": "https://schoolwith.me/reviews/34454",
+   "last_crawl_time": "2026-12-05T21:49:49Z"
   },
   {
-   "url": "https://schoolwith.me/reviews/31552",
+   "url": "https://schoolwith.me/reviews/34465",
    "group": "口コミ",
    "from": "unknown_to_google",
    "to": "discovered_not_indexed",
@@ -1793,9 +793,9 @@
    "last_crawl_time": ""
   },
   {
-   "url": "https://schoolwith.me/reviews/31557",
+   "url": "https://schoolwith.me/reviews/45918",
    "group": "口コミ",
-   "from": "discovered_not_indexed",
+   "from": "unchecked",
    "to": "unknown_to_google",
    "coverage_raw": "URL が Google に認識されていません",
    "google_canonical": "",
@@ -1803,79 +803,19 @@
    "last_crawl_time": ""
   },
   {
-   "url": "https://schoolwith.me/reviews/31575",
+   "url": "https://schoolwith.me/reviews/45919",
    "group": "口コミ",
-   "from": "discovered_not_indexed",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/reviews/31611",
-   "group": "口コミ",
-   "from": "discovered_not_indexed",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/reviews/31633",
-   "group": "口コミ",
-   "from": "unknown_to_google",
-   "to": "discovered_not_indexed",
-   "coverage_raw": "検出 - インデックス未登録",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/reviews/31783",
-   "group": "口コミ",
-   "from": "discovered_not_indexed",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/reviews/31839",
-   "group": "口コミ",
-   "from": "unknown_to_google",
-   "to": "discovered_not_indexed",
-   "coverage_raw": "検出 - インデックス未登録",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/reviews/31883",
-   "group": "口コミ",
-   "from": "discovered_not_indexed",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/reviews/31894",
-   "group": "口コミ",
-   "from": "unknown_to_google",
+   "from": "unchecked",
    "to": "indexed",
    "coverage_raw": "送信して登録されました",
-   "google_canonical": "https://schoolwith.me/reviews/31894",
-   "user_canonical": "https://schoolwith.me/reviews/31894",
-   "last_crawl_time": "2026-12-09T14:22:14Z"
+   "google_canonical": "https://schoolwith.me/reviews/45919",
+   "user_canonical": "https://schoolwith.me/reviews/45919",
+   "last_crawl_time": "2026-12-11T14:13:31Z"
   },
   {
-   "url": "https://schoolwith.me/reviews/31951",
+   "url": "https://schoolwith.me/reviews/45920",
    "group": "口コミ",
-   "from": "discovered_not_indexed",
+   "from": "unchecked",
    "to": "unknown_to_google",
    "coverage_raw": "URL が Google に認識されていません",
    "google_canonical": "",
@@ -1883,7 +823,27 @@
    "last_crawl_time": ""
   },
   {
-   "url": "https://schoolwith.me/reviews/32033",
+   "url": "https://schoolwith.me/reviews/45921",
+   "group": "口コミ",
+   "from": "unchecked",
+   "to": "indexed",
+   "coverage_raw": "送信して登録されました",
+   "google_canonical": "https://schoolwith.me/reviews/45921",
+   "user_canonical": "https://schoolwith.me/reviews/45921",
+   "last_crawl_time": "2026-12-11T08:06:41Z"
+  },
+  {
+   "url": "https://schoolwith.me/schools/review/20246",
+   "group": "口コミ",
+   "from": "indexed",
+   "to": "crawled_not_indexed",
+   "coverage_raw": "クロール済み - インデックス未登録",
+   "google_canonical": "https://schoolwith.me/schools/review/20246",
+   "user_canonical": "https://schoolwith.me/schools/review/20246",
+   "last_crawl_time": "2026-11-06T00:19:14Z"
+  },
+  {
+   "url": "https://schoolwith.me/schools/review/20806",
    "group": "口コミ",
    "from": "unknown_to_google",
    "to": "discovered_not_indexed",
@@ -1893,7 +853,27 @@
    "last_crawl_time": ""
   },
   {
-   "url": "https://schoolwith.me/reviews/32078",
+   "url": "https://schoolwith.me/schools/review/20807",
+   "group": "口コミ",
+   "from": "crawled_not_indexed",
+   "to": "indexed",
+   "coverage_raw": "送信して登録されました",
+   "google_canonical": "https://schoolwith.me/schools/review/20807",
+   "user_canonical": "https://schoolwith.me/schools/review/20807",
+   "last_crawl_time": "2026-12-10T09:24:31Z"
+  },
+  {
+   "url": "https://schoolwith.me/schools/review/246",
+   "group": "口コミ",
+   "from": "discovered_not_indexed",
+   "to": "unknown_to_google",
+   "coverage_raw": "URL が Google に認識されていません",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/schools/review/30178",
    "group": "口コミ",
    "from": "unknown_to_google",
    "to": "discovered_not_indexed",
@@ -1903,7 +883,7 @@
    "last_crawl_time": ""
   },
   {
-   "url": "https://schoolwith.me/reviews/32292",
+   "url": "https://schoolwith.me/schools/review/30342",
    "group": "口コミ",
    "from": "discovered_not_indexed",
    "to": "unknown_to_google",
@@ -1913,7 +893,7 @@
    "last_crawl_time": ""
   },
   {
-   "url": "https://schoolwith.me/reviews/32398",
+   "url": "https://schoolwith.me/schools/review/40373",
    "group": "口コミ",
    "from": "discovered_not_indexed",
    "to": "unknown_to_google",
@@ -1923,44 +903,24 @@
    "last_crawl_time": ""
   },
   {
-   "url": "https://schoolwith.me/reviews/32408",
+   "url": "https://schoolwith.me/schools/review/70037",
    "group": "口コミ",
    "from": "unknown_to_google",
    "to": "discovered_not_indexed",
    "coverage_raw": "検出 - インデックス未登録",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/reviews/32532",
-   "group": "口コミ",
-   "from": "discovered_not_indexed",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
-   "google_canonical": "",
-   "user_canonical": "",
-   "last_crawl_time": ""
-  },
-  {
-   "url": "https://schoolwith.me/reviews/32613",
-   "group": "口コミ",
-   "from": "discovered_not_indexed",
-   "to": "unknown_to_google",
-   "coverage_raw": "URL が Google に認識されていません",
    "google_canonical": "",
    "user_canonical": "",
    "last_crawl_time": ""
   }
  ],
- "change_count": 194,
+ "change_count": 90,
  "status_cards": [
   {
    "key": "crawled_not_indexed",
    "label": "クロール済み - インデックス未登録",
    "short": "クロール済み・未登録",
-   "count": 191,
-   "delta": 2,
+   "count": 189,
+   "delta": -2,
    "light": "#2a78d6",
    "dark": "#3987e5"
   },
@@ -1968,8 +928,8 @@
    "key": "discovered_not_indexed",
    "label": "検出 - インデックス未登録",
    "short": "検出・未登録",
-   "count": 1033,
-   "delta": -51,
+   "count": 1061,
+   "delta": 28,
    "light": "#eb6834",
    "dark": "#d95926"
   },
@@ -2047,24 +1007,24 @@
   "rows": [
    {
     "group": "口コミ",
-    "total": 8956,
+    "total": 8960,
     "cells": [
-     7497,
-     168,
-     689,
+     7504,
+     165,
+     710,
      0,
      0,
      0,
      0,
-     602
+     581
     ],
-    "problems": 857
+    "problems": 875
    },
    {
     "group": "コラム",
-    "total": 1981,
+    "total": 1978,
     "cells": [
-     1945,
+     1942,
      2,
      21,
      0,
@@ -2079,16 +1039,16 @@
     "group": "スクール",
     "total": 1062,
     "cells": [
-     627,
-     5,
-     207,
+     628,
+     6,
+     215,
      0,
-     114,
+     112,
      0,
      0,
-     109
+     101
     ],
-    "problems": 212
+    "problems": 221
    },
    {
     "group": "エリア",
@@ -2201,14 +1161,14 @@
     "cells": [
      0,
      0,
-     3,
+     2,
      0,
      0,
      0,
      0,
-     2
+     3
     ],
-    "problems": 3
+    "problems": 2
    },
    {
     "group": "TOP",
@@ -2229,7 +1189,7 @@
  },
  "problems_shown": [
   {
-   "url": "https://schoolwith.me/applications/a_complete/1",
+   "url": "https://schoolwith.me/attention",
    "group": "その他",
    "status": "検出・未登録",
    "status_key": "discovered_not_indexed",
@@ -2238,7 +1198,7 @@
    "crawl": ""
   },
   {
-   "url": "https://schoolwith.me/attention",
+   "url": "https://schoolwith.me/users/register",
    "group": "その他",
    "status": "検出・未登録",
    "status_key": "discovered_not_indexed",
@@ -3433,6 +2393,15 @@
    "gc": "",
    "uc": "",
    "crawl": "2026-09-20"
+  },
+  {
+   "url": "https://schoolwith.me/schools/photo_movie/photo/40376",
+   "group": "スクール",
+   "status": "クロール済み・未登録",
+   "status_key": "crawled_not_indexed",
+   "gc": "https://schoolwith.me/schools/photo_movie/photo/40376",
+   "uc": "https://schoolwith.me/schools/40376",
+   "crawl": "2026-06-01"
   },
   {
    "url": "https://schoolwith.me/schools/curriculum/20245",
@@ -4785,7 +3754,7 @@
    "crawl": ""
   },
   {
-   "url": "https://schoolwith.me/schools/photo_movie/photo/30030",
+   "url": "https://schoolwith.me/schools/photo_movie/photo/30050",
    "group": "スクール",
    "status": "検出・未登録",
    "status_key": "discovered_not_indexed",
@@ -4794,7 +3763,7 @@
    "crawl": ""
   },
   {
-   "url": "https://schoolwith.me/schools/photo_movie/photo/30050",
+   "url": "https://schoolwith.me/schools/photo_movie/photo/30066",
    "group": "スクール",
    "status": "検出・未登録",
    "status_key": "discovered_not_indexed",
@@ -4813,6 +3782,15 @@
   },
   {
    "url": "https://schoolwith.me/schools/photo_movie/photo/30071",
+   "group": "スクール",
+   "status": "検出・未登録",
+   "status_key": "discovered_not_indexed",
+   "gc": "",
+   "uc": "",
+   "crawl": ""
+  },
+  {
+   "url": "https://schoolwith.me/schools/photo_movie/photo/30073",
    "group": "スクール",
    "status": "検出・未登録",
    "status_key": "discovered_not_indexed",
@@ -4875,15 +3853,6 @@
    "crawl": ""
   },
   {
-   "url": "https://schoolwith.me/schools/photo_movie/photo/30227",
-   "group": "スクール",
-   "status": "検出・未登録",
-   "status_key": "discovered_not_indexed",
-   "gc": "",
-   "uc": "",
-   "crawl": ""
-  },
-  {
    "url": "https://schoolwith.me/schools/photo_movie/photo/30343",
    "group": "スクール",
    "status": "検出・未登録",
@@ -4902,7 +3871,7 @@
    "crawl": ""
   },
   {
-   "url": "https://schoolwith.me/schools/photo_movie/photo/40009",
+   "url": "https://schoolwith.me/schools/photo_movie/photo/40010",
    "group": "スクール",
    "status": "検出・未登録",
    "status_key": "discovered_not_indexed",
@@ -4929,7 +3898,7 @@
    "crawl": ""
   },
   {
-   "url": "https://schoolwith.me/schools/photo_movie/photo/40027",
+   "url": "https://schoolwith.me/schools/photo_movie/photo/40048",
    "group": "スクール",
    "status": "検出・未登録",
    "status_key": "discovered_not_indexed",
@@ -4938,7 +3907,16 @@
    "crawl": ""
   },
   {
-   "url": "https://schoolwith.me/schools/photo_movie/photo/40048",
+   "url": "https://schoolwith.me/schools/photo_movie/photo/40057",
+   "group": "スクール",
+   "status": "検出・未登録",
+   "status_key": "discovered_not_indexed",
+   "gc": "",
+   "uc": "",
+   "crawl": ""
+  },
+  {
+   "url": "https://schoolwith.me/schools/photo_movie/photo/40059",
    "group": "スクール",
    "status": "検出・未登録",
    "status_key": "discovered_not_indexed",
@@ -4966,6 +3944,33 @@
   },
   {
    "url": "https://schoolwith.me/schools/photo_movie/photo/40069",
+   "group": "スクール",
+   "status": "検出・未登録",
+   "status_key": "discovered_not_indexed",
+   "gc": "",
+   "uc": "",
+   "crawl": ""
+  },
+  {
+   "url": "https://schoolwith.me/schools/photo_movie/photo/40087",
+   "group": "スクール",
+   "status": "検出・未登録",
+   "status_key": "discovered_not_indexed",
+   "gc": "",
+   "uc": "",
+   "crawl": ""
+  },
+  {
+   "url": "https://schoolwith.me/schools/photo_movie/photo/40088",
+   "group": "スクール",
+   "status": "検出・未登録",
+   "status_key": "discovered_not_indexed",
+   "gc": "",
+   "uc": "",
+   "crawl": ""
+  },
+  {
+   "url": "https://schoolwith.me/schools/photo_movie/photo/40097",
    "group": "スクール",
    "status": "検出・未登録",
    "status_key": "discovered_not_indexed",
@@ -5019,6 +4024,24 @@
    "crawl": ""
   },
   {
+   "url": "https://schoolwith.me/schools/photo_movie/photo/40364",
+   "group": "スクール",
+   "status": "検出・未登録",
+   "status_key": "discovered_not_indexed",
+   "gc": "",
+   "uc": "",
+   "crawl": ""
+  },
+  {
+   "url": "https://schoolwith.me/schools/photo_movie/photo/40365",
+   "group": "スクール",
+   "status": "検出・未登録",
+   "status_key": "discovered_not_indexed",
+   "gc": "",
+   "uc": "",
+   "crawl": ""
+  },
+  {
    "url": "https://schoolwith.me/schools/photo_movie/photo/40367",
    "group": "スクール",
    "status": "検出・未登録",
@@ -5046,6 +4069,15 @@
    "crawl": ""
   },
   {
+   "url": "https://schoolwith.me/schools/photo_movie/photo/40373",
+   "group": "スクール",
+   "status": "検出・未登録",
+   "status_key": "discovered_not_indexed",
+   "gc": "",
+   "uc": "",
+   "crawl": ""
+  },
+  {
    "url": "https://schoolwith.me/schools/photo_movie/photo/40375",
    "group": "スクール",
    "status": "検出・未登録",
@@ -5055,16 +4087,7 @@
    "crawl": ""
   },
   {
-   "url": "https://schoolwith.me/schools/photo_movie/photo/50002",
-   "group": "スクール",
-   "status": "検出・未登録",
-   "status_key": "discovered_not_indexed",
-   "gc": "",
-   "uc": "",
-   "crawl": ""
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/photo/50003",
+   "url": "https://schoolwith.me/schools/photo_movie/photo/50007",
    "group": "スクール",
    "status": "検出・未登録",
    "status_key": "discovered_not_indexed",
@@ -5082,25 +4105,7 @@
    "crawl": ""
   },
   {
-   "url": "https://schoolwith.me/schools/photo_movie/photo/50020",
-   "group": "スクール",
-   "status": "検出・未登録",
-   "status_key": "discovered_not_indexed",
-   "gc": "",
-   "uc": "",
-   "crawl": ""
-  },
-  {
    "url": "https://schoolwith.me/schools/photo_movie/photo/50030",
-   "group": "スクール",
-   "status": "検出・未登録",
-   "status_key": "discovered_not_indexed",
-   "gc": "",
-   "uc": "",
-   "crawl": ""
-  },
-  {
-   "url": "https://schoolwith.me/schools/photo_movie/photo/50037",
    "group": "スクール",
    "status": "検出・未登録",
    "status_key": "discovered_not_indexed",
@@ -5127,7 +4132,16 @@
    "crawl": ""
   },
   {
-   "url": "https://schoolwith.me/schools/photo_movie/photo/50062",
+   "url": "https://schoolwith.me/schools/photo_movie/photo/50083",
+   "group": "スクール",
+   "status": "検出・未登録",
+   "status_key": "discovered_not_indexed",
+   "gc": "",
+   "uc": "",
+   "crawl": ""
+  },
+  {
+   "url": "https://schoolwith.me/schools/photo_movie/photo/50084",
    "group": "スクール",
    "status": "検出・未登録",
    "status_key": "discovered_not_indexed",
@@ -5181,6 +4195,24 @@
    "crawl": ""
   },
   {
+   "url": "https://schoolwith.me/schools/photo_movie/photo/50337",
+   "group": "スクール",
+   "status": "検出・未登録",
+   "status_key": "discovered_not_indexed",
+   "gc": "",
+   "uc": "",
+   "crawl": ""
+  },
+  {
+   "url": "https://schoolwith.me/schools/photo_movie/photo/50352",
+   "group": "スクール",
+   "status": "検出・未登録",
+   "status_key": "discovered_not_indexed",
+   "gc": "",
+   "uc": "",
+   "crawl": ""
+  },
+  {
    "url": "https://schoolwith.me/schools/photo_movie/photo/50379",
    "group": "スクール",
    "status": "検出・未登録",
@@ -5226,6 +4258,15 @@
    "crawl": ""
   },
   {
+   "url": "https://schoolwith.me/schools/photo_movie/photo/70005",
+   "group": "スクール",
+   "status": "検出・未登録",
+   "status_key": "discovered_not_indexed",
+   "gc": "",
+   "uc": "",
+   "crawl": ""
+  },
+  {
    "url": "https://schoolwith.me/schools/photo_movie/photo/70010",
    "group": "スクール",
    "status": "検出・未登録",
@@ -5253,7 +4294,7 @@
    "crawl": ""
   },
   {
-   "url": "https://schoolwith.me/schools/photo_movie/photo/70046",
+   "url": "https://schoolwith.me/schools/photo_movie/photo/70074",
    "group": "スクール",
    "status": "検出・未登録",
    "status_key": "discovered_not_indexed",
@@ -5262,7 +4303,7 @@
    "crawl": ""
   },
   {
-   "url": "https://schoolwith.me/schools/photo_movie/photo/70074",
+   "url": "https://schoolwith.me/schools/photo_movie/photo/70110",
    "group": "スクール",
    "status": "検出・未登録",
    "status_key": "discovered_not_indexed",
@@ -5308,15 +4349,6 @@
   },
   {
    "url": "https://schoolwith.me/?afid=POc2mn9nN69dke7L06qAZnJg9TCTWcDE0qe7&cid=c01jjrx2f2hq37h4pxxv7py4t74&p=ph3a8u9yn97o",
-   "group": "パラメータ付き",
-   "status": "検出・未登録",
-   "status_key": "discovered_not_indexed",
-   "gc": "",
-   "uc": "",
-   "crawl": ""
-  },
-  {
-   "url": "https://schoolwith.me/users?src_user=school_bookmark",
    "group": "パラメータ付き",
    "status": "検出・未登録",
    "status_key": "discovered_not_indexed",
@@ -5649,15 +4681,6 @@
    "crawl": "2026-10-06"
   },
   {
-   "url": "https://schoolwith.me/reviews/32758",
-   "group": "口コミ",
-   "status": "クロール済み・未登録",
-   "status_key": "crawled_not_indexed",
-   "gc": "https://schoolwith.me/reviews/32758",
-   "uc": "https://schoolwith.me/reviews/32758",
-   "crawl": "2026-08-03"
-  },
-  {
    "url": "https://schoolwith.me/reviews/32825",
    "group": "口コミ",
    "status": "クロール済み・未登録",
@@ -5674,15 +4697,6 @@
    "gc": "https://schoolwith.me/reviews/32847",
    "uc": "https://schoolwith.me/reviews/32847",
    "crawl": "2026-08-19"
-  },
-  {
-   "url": "https://schoolwith.me/reviews/32879",
-   "group": "口コミ",
-   "status": "クロール済み・未登録",
-   "status_key": "crawled_not_indexed",
-   "gc": "https://schoolwith.me/reviews/32879",
-   "uc": "https://schoolwith.me/reviews/32879",
-   "crawl": "2026-11-12"
   },
   {
    "url": "https://schoolwith.me/reviews/33029",
@@ -5757,6 +4771,15 @@
    "crawl": "2026-09-29"
   },
   {
+   "url": "https://schoolwith.me/reviews/33579",
+   "group": "口コミ",
+   "status": "クロール済み・未登録",
+   "status_key": "crawled_not_indexed",
+   "gc": "https://schoolwith.me/reviews/33579",
+   "uc": "https://schoolwith.me/reviews/33579",
+   "crawl": "2026-10-19"
+  },
+  {
    "url": "https://schoolwith.me/reviews/33656",
    "group": "口コミ",
    "status": "クロール済み・未登録",
@@ -5764,15 +4787,6 @@
    "gc": "https://schoolwith.me/reviews/33656",
    "uc": "https://schoolwith.me/reviews/33656",
    "crawl": "2026-07-04"
-  },
-  {
-   "url": "https://schoolwith.me/reviews/33681",
-   "group": "口コミ",
-   "status": "クロール済み・未登録",
-   "status_key": "crawled_not_indexed",
-   "gc": "https://schoolwith.me/reviews/33681",
-   "uc": "https://schoolwith.me/reviews/33681",
-   "crawl": "2026-12-02"
   },
   {
    "url": "https://schoolwith.me/reviews/33787",
@@ -5793,13 +4807,13 @@
    "crawl": "2026-08-12"
   },
   {
-   "url": "https://schoolwith.me/reviews/34247",
+   "url": "https://schoolwith.me/reviews/34259",
    "group": "口コミ",
    "status": "クロール済み・未登録",
    "status_key": "crawled_not_indexed",
-   "gc": "https://schoolwith.me/reviews/34247",
-   "uc": "https://schoolwith.me/reviews/34247",
-   "crawl": "2026-10-06"
+   "gc": "https://schoolwith.me/reviews/34259",
+   "uc": "https://schoolwith.me/reviews/34259",
+   "crawl": "2026-08-02"
   },
   {
    "url": "https://schoolwith.me/reviews/34290",
@@ -5809,15 +4823,6 @@
    "gc": "https://schoolwith.me/reviews/34290",
    "uc": "https://schoolwith.me/reviews/34290",
    "crawl": "2026-07-01"
-  },
-  {
-   "url": "https://schoolwith.me/reviews/34454",
-   "group": "口コミ",
-   "status": "クロール済み・未登録",
-   "status_key": "crawled_not_indexed",
-   "gc": "https://schoolwith.me/reviews/34454",
-   "uc": "https://schoolwith.me/reviews/34454",
-   "crawl": "2026-11-05"
   },
   {
    "url": "https://schoolwith.me/reviews/34577",
@@ -7035,13 +6040,13 @@
    "crawl": "2026-09-25"
   },
   {
-   "url": "https://schoolwith.me/schools/review/20807",
+   "url": "https://schoolwith.me/schools/review/20246",
    "group": "口コミ",
    "status": "クロール済み・未登録",
    "status_key": "crawled_not_indexed",
-   "gc": "https://schoolwith.me/schools/review/20807",
-   "uc": "https://schoolwith.me/schools/review/20807",
-   "crawl": "2026-08-06"
+   "gc": "https://schoolwith.me/schools/review/20246",
+   "uc": "https://schoolwith.me/schools/review/20246",
+   "crawl": "2026-11-06"
   },
   {
    "url": "https://schoolwith.me/reviews/31427",
@@ -7332,7 +6337,34 @@
    "crawl": ""
   },
   {
+   "url": "https://schoolwith.me/reviews/32888",
+   "group": "口コミ",
+   "status": "検出・未登録",
+   "status_key": "discovered_not_indexed",
+   "gc": "",
+   "uc": "",
+   "crawl": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/32903",
+   "group": "口コミ",
+   "status": "検出・未登録",
+   "status_key": "discovered_not_indexed",
+   "gc": "",
+   "uc": "",
+   "crawl": ""
+  },
+  {
    "url": "https://schoolwith.me/reviews/32957",
+   "group": "口コミ",
+   "status": "検出・未登録",
+   "status_key": "discovered_not_indexed",
+   "gc": "",
+   "uc": "",
+   "crawl": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/32975",
    "group": "口コミ",
    "status": "検出・未登録",
    "status_key": "discovered_not_indexed",
@@ -7350,6 +6382,15 @@
    "crawl": ""
   },
   {
+   "url": "https://schoolwith.me/reviews/33038",
+   "group": "口コミ",
+   "status": "検出・未登録",
+   "status_key": "discovered_not_indexed",
+   "gc": "",
+   "uc": "",
+   "crawl": ""
+  },
+  {
    "url": "https://schoolwith.me/reviews/33065",
    "group": "口コミ",
    "status": "検出・未登録",
@@ -7359,7 +6400,7 @@
    "crawl": ""
   },
   {
-   "url": "https://schoolwith.me/reviews/33257",
+   "url": "https://schoolwith.me/reviews/33070",
    "group": "口コミ",
    "status": "検出・未登録",
    "status_key": "discovered_not_indexed",
@@ -7368,7 +6409,61 @@
    "crawl": ""
   },
   {
-   "url": "https://schoolwith.me/reviews/33359",
+   "url": "https://schoolwith.me/reviews/33122",
+   "group": "口コミ",
+   "status": "検出・未登録",
+   "status_key": "discovered_not_indexed",
+   "gc": "",
+   "uc": "",
+   "crawl": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/33141",
+   "group": "口コミ",
+   "status": "検出・未登録",
+   "status_key": "discovered_not_indexed",
+   "gc": "",
+   "uc": "",
+   "crawl": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/33221",
+   "group": "口コミ",
+   "status": "検出・未登録",
+   "status_key": "discovered_not_indexed",
+   "gc": "",
+   "uc": "",
+   "crawl": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/33225",
+   "group": "口コミ",
+   "status": "検出・未登録",
+   "status_key": "discovered_not_indexed",
+   "gc": "",
+   "uc": "",
+   "crawl": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/33287",
+   "group": "口コミ",
+   "status": "検出・未登録",
+   "status_key": "discovered_not_indexed",
+   "gc": "",
+   "uc": "",
+   "crawl": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/33328",
+   "group": "口コミ",
+   "status": "検出・未登録",
+   "status_key": "discovered_not_indexed",
+   "gc": "",
+   "uc": "",
+   "crawl": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/33360",
    "group": "口コミ",
    "status": "検出・未登録",
    "status_key": "discovered_not_indexed",
@@ -7378,6 +6473,15 @@
   },
   {
    "url": "https://schoolwith.me/reviews/33397",
+   "group": "口コミ",
+   "status": "検出・未登録",
+   "status_key": "discovered_not_indexed",
+   "gc": "",
+   "uc": "",
+   "crawl": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/33403",
    "group": "口コミ",
    "status": "検出・未登録",
    "status_key": "discovered_not_indexed",
@@ -7404,6 +6508,15 @@
    "crawl": ""
   },
   {
+   "url": "https://schoolwith.me/reviews/33436",
+   "group": "口コミ",
+   "status": "検出・未登録",
+   "status_key": "discovered_not_indexed",
+   "gc": "",
+   "uc": "",
+   "crawl": ""
+  },
+  {
    "url": "https://schoolwith.me/reviews/33445",
    "group": "口コミ",
    "status": "検出・未登録",
@@ -7413,7 +6526,7 @@
    "crawl": ""
   },
   {
-   "url": "https://schoolwith.me/reviews/33455",
+   "url": "https://schoolwith.me/reviews/33450",
    "group": "口コミ",
    "status": "検出・未登録",
    "status_key": "discovered_not_indexed",
@@ -7449,6 +6562,24 @@
    "crawl": ""
   },
   {
+   "url": "https://schoolwith.me/reviews/33606",
+   "group": "口コミ",
+   "status": "検出・未登録",
+   "status_key": "discovered_not_indexed",
+   "gc": "",
+   "uc": "",
+   "crawl": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/33608",
+   "group": "口コミ",
+   "status": "検出・未登録",
+   "status_key": "discovered_not_indexed",
+   "gc": "",
+   "uc": "",
+   "crawl": ""
+  },
+  {
    "url": "https://schoolwith.me/reviews/33620",
    "group": "口コミ",
    "status": "検出・未登録",
@@ -7458,7 +6589,7 @@
    "crawl": ""
   },
   {
-   "url": "https://schoolwith.me/reviews/33763",
+   "url": "https://schoolwith.me/reviews/33709",
    "group": "口コミ",
    "status": "検出・未登録",
    "status_key": "discovered_not_indexed",
@@ -7467,7 +6598,7 @@
    "crawl": ""
   },
   {
-   "url": "https://schoolwith.me/reviews/33782",
+   "url": "https://schoolwith.me/reviews/33735",
    "group": "口コミ",
    "status": "検出・未登録",
    "status_key": "discovered_not_indexed",
@@ -7476,7 +6607,25 @@
    "crawl": ""
   },
   {
-   "url": "https://schoolwith.me/reviews/33927",
+   "url": "https://schoolwith.me/reviews/33751",
+   "group": "口コミ",
+   "status": "検出・未登録",
+   "status_key": "discovered_not_indexed",
+   "gc": "",
+   "uc": "",
+   "crawl": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/33844",
+   "group": "口コミ",
+   "status": "検出・未登録",
+   "status_key": "discovered_not_indexed",
+   "gc": "",
+   "uc": "",
+   "crawl": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/33900",
    "group": "口コミ",
    "status": "検出・未登録",
    "status_key": "discovered_not_indexed",
@@ -7486,15 +6635,6 @@
   },
   {
    "url": "https://schoolwith.me/reviews/33947",
-   "group": "口コミ",
-   "status": "検出・未登録",
-   "status_key": "discovered_not_indexed",
-   "gc": "",
-   "uc": "",
-   "crawl": ""
-  },
-  {
-   "url": "https://schoolwith.me/reviews/33980",
    "group": "口コミ",
    "status": "検出・未登録",
    "status_key": "discovered_not_indexed",
@@ -7513,6 +6653,60 @@
   },
   {
    "url": "https://schoolwith.me/reviews/34023",
+   "group": "口コミ",
+   "status": "検出・未登録",
+   "status_key": "discovered_not_indexed",
+   "gc": "",
+   "uc": "",
+   "crawl": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/34157",
+   "group": "口コミ",
+   "status": "検出・未登録",
+   "status_key": "discovered_not_indexed",
+   "gc": "",
+   "uc": "",
+   "crawl": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/34241",
+   "group": "口コミ",
+   "status": "検出・未登録",
+   "status_key": "discovered_not_indexed",
+   "gc": "",
+   "uc": "",
+   "crawl": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/34244",
+   "group": "口コミ",
+   "status": "検出・未登録",
+   "status_key": "discovered_not_indexed",
+   "gc": "",
+   "uc": "",
+   "crawl": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/34260",
+   "group": "口コミ",
+   "status": "検出・未登録",
+   "status_key": "discovered_not_indexed",
+   "gc": "",
+   "uc": "",
+   "crawl": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/34441",
+   "group": "口コミ",
+   "status": "検出・未登録",
+   "status_key": "discovered_not_indexed",
+   "gc": "",
+   "uc": "",
+   "crawl": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/34465",
    "group": "口コミ",
    "status": "検出・未登録",
    "status_key": "discovered_not_indexed",
@@ -13200,7 +12394,7 @@
    "crawl": ""
   },
   {
-   "url": "https://schoolwith.me/schools/review/246",
+   "url": "https://schoolwith.me/schools/review/20806",
    "group": "口コミ",
    "status": "検出・未登録",
    "status_key": "discovered_not_indexed",
@@ -13209,16 +12403,7 @@
    "crawl": ""
   },
   {
-   "url": "https://schoolwith.me/schools/review/30342",
-   "group": "口コミ",
-   "status": "検出・未登録",
-   "status_key": "discovered_not_indexed",
-   "gc": "",
-   "uc": "",
-   "crawl": ""
-  },
-  {
-   "url": "https://schoolwith.me/schools/review/40373",
+   "url": "https://schoolwith.me/schools/review/30178",
    "group": "口コミ",
    "status": "検出・未登録",
    "status_key": "discovered_not_indexed",
@@ -13245,6 +12430,15 @@
    "crawl": ""
   },
   {
+   "url": "https://schoolwith.me/schools/review/70037",
+   "group": "口コミ",
+   "status": "検出・未登録",
+   "status_key": "discovered_not_indexed",
+   "gc": "",
+   "uc": "",
+   "crawl": ""
+  },
+  {
    "url": "https://schoolwith.me/countries/AE/types/short_term",
    "group": "国",
    "status": "検出・未登録",
@@ -13254,7 +12448,7 @@
    "crawl": ""
   }
  ],
- "problems_total": 1225,
+ "problems_total": 1251,
  "problems_truncated": false,
  "unknown_states": [],
  "status_labels": {
