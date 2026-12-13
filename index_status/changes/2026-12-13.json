@@ -1,0 +1,86 @@
+{
+ "date": "2026-12-13",
+ "summary": {
+  "total_urls": 14055,
+  "checked_today": 201,
+  "errors_today": 52,
+  "aborted": true,
+  "changed_today": 6,
+  "counts": {
+   "indexed": 11917,
+   "discovered_not_indexed": 1061,
+   "unknown_to_google": 765,
+   "dup_google_chose_different": 1,
+   "crawled_not_indexed": 189,
+   "not_found": 5,
+   "excluded_noindex": 4,
+   "alternate_canonical": 113
+  },
+  "problem_total": 1251,
+  "unchecked": 0,
+  "unknown_coverage_states": [],
+  "generated_at": "2026-12-13T09:20:15+00:00"
+ },
+ "changes": [
+  {
+   "url": "https://schoolwith.me/reviews/34624",
+   "group": "口コミ",
+   "from": "discovered_not_indexed",
+   "to": "unknown_to_google",
+   "coverage_raw": "URL が Google に認識されていません",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/34639",
+   "group": "口コミ",
+   "from": "unknown_to_google",
+   "to": "discovered_not_indexed",
+   "coverage_raw": "検出 - インデックス未登録",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/34735",
+   "group": "口コミ",
+   "from": "unknown_to_google",
+   "to": "discovered_not_indexed",
+   "coverage_raw": "検出 - インデックス未登録",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/34749",
+   "group": "口コミ",
+   "from": "indexed",
+   "to": "crawled_not_indexed",
+   "coverage_raw": "クロール済み - インデックス未登録",
+   "google_canonical": "https://schoolwith.me/reviews/34749",
+   "user_canonical": "https://schoolwith.me/reviews/34749",
+   "last_crawl_time": "2026-10-19T02:35:52Z"
+  },
+  {
+   "url": "https://schoolwith.me/reviews/34779",
+   "group": "口コミ",
+   "from": "crawled_not_indexed",
+   "to": "indexed",
+   "coverage_raw": "送信して登録されました",
+   "google_canonical": "https://schoolwith.me/reviews/34779",
+   "user_canonical": "https://schoolwith.me/reviews/34779",
+   "last_crawl_time": "2026-09-20T09:37:25Z"
+  },
+  {
+   "url": "https://schoolwith.me/reviews/34784",
+   "group": "口コミ",
+   "from": "discovered_not_indexed",
+   "to": "unknown_to_google",
+   "coverage_raw": "URL が Google に認識されていません",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  }
+ ]
+}
