@@ -1,59 +1,109 @@
 {
- "run_date": "2026-12-18",
- "generated_at": "2026-12-18T01:03:26+00:00",
- "total_urls": 13968,
- "indexed": 11858,
- "indexed_delta": 1,
- "problem_total": 1175,
- "problem_delta": -4,
+ "run_date": "2026-12-19",
+ "generated_at": "2026-12-19T00:56:50+00:00",
+ "total_urls": 13970,
+ "indexed": 11863,
+ "indexed_delta": 5,
+ "problem_total": 1181,
+ "problem_delta": 6,
  "unchecked": 0,
- "checked_today": 201,
- "errors_today": 58,
- "aborted": true,
+ "checked_today": 1800,
+ "errors_today": 0,
+ "aborted": false,
  "oldest_checked_at": "2026-11-29",
  "changes": [
   {
-   "url": "https://schoolwith.me/campaigns/referral",
-   "group": "その他",
-   "from": "unchecked",
-   "to": "indexed",
-   "coverage_raw": "送信して登録されました",
-   "google_canonical": "https://schoolwith.me/campaigns/referral",
-   "user_canonical": "https://schoolwith.me/campaigns/referral",
-   "last_crawl_time": "2026-12-17T08:36:38Z"
+   "url": "https://schoolwith.me/category/schools/campaign/country_id:3/area_id:3003",
+   "group": "カテゴリ",
+   "from": "unknown_to_google",
+   "to": "discovered_not_indexed",
+   "coverage_raw": "検出 - インデックス未登録",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
   },
   {
-   "url": "https://schoolwith.me/columns/33874",
+   "url": "https://schoolwith.me/columns/32578",
    "group": "コラム",
-   "from": "unchecked",
-   "to": "indexed",
-   "coverage_raw": "送信して登録されました",
-   "google_canonical": "https://schoolwith.me/columns/33874",
-   "user_canonical": "https://schoolwith.me/columns/33874",
-   "last_crawl_time": "2026-12-17T04:33:07Z"
+   "from": "discovered_not_indexed",
+   "to": "unknown_to_google",
+   "coverage_raw": "URL が Google に認識されていません",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
   },
   {
-   "url": "https://schoolwith.me/columns/33875",
-   "group": "コラム",
-   "from": "unchecked",
-   "to": "indexed",
-   "coverage_raw": "送信して登録されました",
-   "google_canonical": "https://schoolwith.me/columns/33875",
-   "user_canonical": "https://schoolwith.me/columns/33875",
-   "last_crawl_time": "2026-12-17T04:33:07Z"
-  },
-  {
-   "url": "https://schoolwith.me/campaigns/review",
+   "url": "https://schoolwith.me/reviews/42103",
    "group": "口コミ",
-   "from": "unchecked",
-   "to": "indexed",
-   "coverage_raw": "送信して登録されました",
-   "google_canonical": "https://schoolwith.me/campaigns/review",
-   "user_canonical": "https://schoolwith.me/campaigns/review",
-   "last_crawl_time": "2026-12-17T08:36:39Z"
+   "from": "unknown_to_google",
+   "to": "discovered_not_indexed",
+   "coverage_raw": "検出 - インデックス未登録",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
   },
   {
-   "url": "https://schoolwith.me/reviews/41614",
+   "url": "https://schoolwith.me/reviews/42138",
+   "group": "口コミ",
+   "from": "unknown_to_google",
+   "to": "discovered_not_indexed",
+   "coverage_raw": "検出 - インデックス未登録",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/42177",
+   "group": "口コミ",
+   "from": "unknown_to_google",
+   "to": "discovered_not_indexed",
+   "coverage_raw": "検出 - インデックス未登録",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/42189",
+   "group": "口コミ",
+   "from": "discovered_not_indexed",
+   "to": "indexed",
+   "coverage_raw": "送信して登録されました",
+   "google_canonical": "https://schoolwith.me/reviews/42189",
+   "user_canonical": "https://schoolwith.me/reviews/42189",
+   "last_crawl_time": "2026-12-16T07:53:13Z"
+  },
+  {
+   "url": "https://schoolwith.me/reviews/42192",
+   "group": "口コミ",
+   "from": "crawled_not_indexed",
+   "to": "indexed",
+   "coverage_raw": "送信して登録されました",
+   "google_canonical": "https://schoolwith.me/reviews/42192",
+   "user_canonical": "https://schoolwith.me/reviews/42192",
+   "last_crawl_time": "2026-12-09T00:34:57Z"
+  },
+  {
+   "url": "https://schoolwith.me/reviews/42228",
+   "group": "口コミ",
+   "from": "unknown_to_google",
+   "to": "discovered_not_indexed",
+   "coverage_raw": "検出 - インデックス未登録",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/42243",
+   "group": "口コミ",
+   "from": "crawled_not_indexed",
+   "to": "indexed",
+   "coverage_raw": "送信して登録されました",
+   "google_canonical": "https://schoolwith.me/reviews/42243",
+   "user_canonical": "https://schoolwith.me/reviews/42243",
+   "last_crawl_time": "2026-12-12T04:51:30Z"
+  },
+  {
+   "url": "https://schoolwith.me/reviews/42263",
    "group": "口コミ",
    "from": "discovered_not_indexed",
    "to": "unknown_to_google",
@@ -63,7 +113,7 @@
    "last_crawl_time": ""
   },
   {
-   "url": "https://schoolwith.me/reviews/41628",
+   "url": "https://schoolwith.me/reviews/42270",
    "group": "口コミ",
    "from": "unknown_to_google",
    "to": "discovered_not_indexed",
@@ -73,7 +123,7 @@
    "last_crawl_time": ""
   },
   {
-   "url": "https://schoolwith.me/reviews/41661",
+   "url": "https://schoolwith.me/reviews/42288",
    "group": "口コミ",
    "from": "unknown_to_google",
    "to": "discovered_not_indexed",
@@ -83,17 +133,227 @@
    "last_crawl_time": ""
   },
   {
-   "url": "https://schoolwith.me/reviews/41688",
+   "url": "https://schoolwith.me/reviews/42326",
+   "group": "口コミ",
+   "from": "unknown_to_google",
+   "to": "discovered_not_indexed",
+   "coverage_raw": "検出 - インデックス未登録",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/42340",
+   "group": "口コミ",
+   "from": "crawled_not_indexed",
+   "to": "indexed",
+   "coverage_raw": "送信して登録されました",
+   "google_canonical": "https://schoolwith.me/reviews/42340",
+   "user_canonical": "https://schoolwith.me/reviews/42340",
+   "last_crawl_time": "2026-12-16T21:43:59Z"
+  },
+  {
+   "url": "https://schoolwith.me/reviews/42354",
+   "group": "口コミ",
+   "from": "unknown_to_google",
+   "to": "discovered_not_indexed",
+   "coverage_raw": "検出 - インデックス未登録",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/42369",
+   "group": "口コミ",
+   "from": "indexed",
+   "to": "crawled_not_indexed",
+   "coverage_raw": "クロール済み - インデックス未登録",
+   "google_canonical": "https://schoolwith.me/reviews/42369",
+   "user_canonical": "https://schoolwith.me/reviews/42369",
+   "last_crawl_time": "2026-09-24T16:56:02Z"
+  },
+  {
+   "url": "https://schoolwith.me/reviews/42380",
+   "group": "口コミ",
+   "from": "discovered_not_indexed",
+   "to": "unknown_to_google",
+   "coverage_raw": "URL が Google に認識されていません",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/42431",
+   "group": "口コミ",
+   "from": "unknown_to_google",
+   "to": "discovered_not_indexed",
+   "coverage_raw": "検出 - インデックス未登録",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/42438",
+   "group": "口コミ",
+   "from": "unknown_to_google",
+   "to": "discovered_not_indexed",
+   "coverage_raw": "検出 - インデックス未登録",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/42439",
+   "group": "口コミ",
+   "from": "discovered_not_indexed",
+   "to": "indexed",
+   "coverage_raw": "送信して登録されました",
+   "google_canonical": "https://schoolwith.me/reviews/42439",
+   "user_canonical": "https://schoolwith.me/reviews/42439",
+   "last_crawl_time": "2026-12-15T07:25:42Z"
+  },
+  {
+   "url": "https://schoolwith.me/reviews/42446",
+   "group": "口コミ",
+   "from": "unknown_to_google",
+   "to": "discovered_not_indexed",
+   "coverage_raw": "検出 - インデックス未登録",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/42449",
+   "group": "口コミ",
+   "from": "discovered_not_indexed",
+   "to": "unknown_to_google",
+   "coverage_raw": "URL が Google に認識されていません",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/42468",
+   "group": "口コミ",
+   "from": "unknown_to_google",
+   "to": "indexed",
+   "coverage_raw": "送信して登録されました",
+   "google_canonical": "https://schoolwith.me/reviews/42468",
+   "user_canonical": "https://schoolwith.me/reviews/42468",
+   "last_crawl_time": "2026-12-15T00:29:16Z"
+  },
+  {
+   "url": "https://schoolwith.me/reviews/42477",
+   "group": "口コミ",
+   "from": "crawled_not_indexed",
+   "to": "indexed",
+   "coverage_raw": "送信して登録されました",
+   "google_canonical": "https://schoolwith.me/reviews/42477",
+   "user_canonical": "https://schoolwith.me/reviews/42477",
+   "last_crawl_time": "2026-12-16T05:29:03Z"
+  },
+  {
+   "url": "https://schoolwith.me/reviews/42497",
+   "group": "口コミ",
+   "from": "discovered_not_indexed",
+   "to": "unknown_to_google",
+   "coverage_raw": "URL が Google に認識されていません",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/42530",
+   "group": "口コミ",
+   "from": "discovered_not_indexed",
+   "to": "unknown_to_google",
+   "coverage_raw": "URL が Google に認識されていません",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/42550",
+   "group": "口コミ",
+   "from": "discovered_not_indexed",
+   "to": "unknown_to_google",
+   "coverage_raw": "URL が Google に認識されていません",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/42559",
+   "group": "口コミ",
+   "from": "discovered_not_indexed",
+   "to": "unknown_to_google",
+   "coverage_raw": "URL が Google に認識されていません",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/42578",
+   "group": "口コミ",
+   "from": "unknown_to_google",
+   "to": "discovered_not_indexed",
+   "coverage_raw": "検出 - インデックス未登録",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/42584",
    "group": "口コミ",
    "from": "indexed",
    "to": "crawled_not_indexed",
    "coverage_raw": "クロール済み - インデックス未登録",
    "google_canonical": "",
    "user_canonical": "",
-   "last_crawl_time": "2026-08-07T23:37:35Z"
+   "last_crawl_time": "2026-08-07T22:14:28Z"
   },
   {
-   "url": "https://schoolwith.me/reviews/41713",
+   "url": "https://schoolwith.me/reviews/42689",
+   "group": "口コミ",
+   "from": "crawled_not_indexed",
+   "to": "indexed",
+   "coverage_raw": "送信して登録されました",
+   "google_canonical": "https://schoolwith.me/reviews/42689",
+   "user_canonical": "https://schoolwith.me/reviews/42689",
+   "last_crawl_time": "2026-12-16T01:21:28Z"
+  },
+  {
+   "url": "https://schoolwith.me/reviews/42714",
+   "group": "口コミ",
+   "from": "discovered_not_indexed",
+   "to": "unknown_to_google",
+   "coverage_raw": "URL が Google に認識されていません",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/42742",
+   "group": "口コミ",
+   "from": "discovered_not_indexed",
+   "to": "unknown_to_google",
+   "coverage_raw": "URL が Google に認識されていません",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/42762",
+   "group": "口コミ",
+   "from": "indexed",
+   "to": "crawled_not_indexed",
+   "coverage_raw": "クロール済み - インデックス未登録",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": "2026-08-03T15:43:03Z"
+  },
+  {
+   "url": "https://schoolwith.me/reviews/42774",
    "group": "口コミ",
    "from": "unknown_to_google",
    "to": "discovered_not_indexed",
@@ -103,7 +363,7 @@
    "last_crawl_time": ""
   },
   {
-   "url": "https://schoolwith.me/reviews/41716",
+   "url": "https://schoolwith.me/reviews/42792",
    "group": "口コミ",
    "from": "discovered_not_indexed",
    "to": "unknown_to_google",
@@ -113,7 +373,157 @@
    "last_crawl_time": ""
   },
   {
-   "url": "https://schoolwith.me/reviews/41830",
+   "url": "https://schoolwith.me/reviews/42831",
+   "group": "口コミ",
+   "from": "indexed",
+   "to": "crawled_not_indexed",
+   "coverage_raw": "クロール済み - インデックス未登録",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": "2026-08-06T20:45:07Z"
+  },
+  {
+   "url": "https://schoolwith.me/reviews/42838",
+   "group": "口コミ",
+   "from": "indexed",
+   "to": "crawled_not_indexed",
+   "coverage_raw": "クロール済み - インデックス未登録",
+   "google_canonical": "https://schoolwith.me/reviews/42838",
+   "user_canonical": "https://schoolwith.me/reviews/42838",
+   "last_crawl_time": "2026-11-14T03:17:48Z"
+  },
+  {
+   "url": "https://schoolwith.me/reviews/42840",
+   "group": "口コミ",
+   "from": "unknown_to_google",
+   "to": "discovered_not_indexed",
+   "coverage_raw": "検出 - インデックス未登録",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/42841",
+   "group": "口コミ",
+   "from": "indexed",
+   "to": "crawled_not_indexed",
+   "coverage_raw": "クロール済み - インデックス未登録",
+   "google_canonical": "https://schoolwith.me/reviews/42841",
+   "user_canonical": "https://schoolwith.me/reviews/42841",
+   "last_crawl_time": "2026-10-22T17:04:36Z"
+  },
+  {
+   "url": "https://schoolwith.me/reviews/42874",
+   "group": "口コミ",
+   "from": "unknown_to_google",
+   "to": "indexed",
+   "coverage_raw": "送信して登録されました",
+   "google_canonical": "https://schoolwith.me/reviews/42874",
+   "user_canonical": "https://schoolwith.me/reviews/42874",
+   "last_crawl_time": "2026-12-15T13:55:01Z"
+  },
+  {
+   "url": "https://schoolwith.me/reviews/42897",
+   "group": "口コミ",
+   "from": "discovered_not_indexed",
+   "to": "indexed",
+   "coverage_raw": "送信して登録されました",
+   "google_canonical": "https://schoolwith.me/reviews/42897",
+   "user_canonical": "https://schoolwith.me/reviews/42897",
+   "last_crawl_time": "2026-12-14T21:54:45Z"
+  },
+  {
+   "url": "https://schoolwith.me/reviews/42917",
+   "group": "口コミ",
+   "from": "unknown_to_google",
+   "to": "discovered_not_indexed",
+   "coverage_raw": "検出 - インデックス未登録",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/42919",
+   "group": "口コミ",
+   "from": "indexed",
+   "to": "crawled_not_indexed",
+   "coverage_raw": "クロール済み - インデックス未登録",
+   "google_canonical": "https://schoolwith.me/reviews/42919",
+   "user_canonical": "https://schoolwith.me/reviews/42919",
+   "last_crawl_time": "2026-11-11T05:44:31Z"
+  },
+  {
+   "url": "https://schoolwith.me/reviews/42925",
+   "group": "口コミ",
+   "from": "unknown_to_google",
+   "to": "discovered_not_indexed",
+   "coverage_raw": "検出 - インデックス未登録",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/42972",
+   "group": "口コミ",
+   "from": "unknown_to_google",
+   "to": "discovered_not_indexed",
+   "coverage_raw": "検出 - インデックス未登録",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/42993",
+   "group": "口コミ",
+   "from": "unknown_to_google",
+   "to": "discovered_not_indexed",
+   "coverage_raw": "検出 - インデックス未登録",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/43063",
+   "group": "口コミ",
+   "from": "unknown_to_google",
+   "to": "discovered_not_indexed",
+   "coverage_raw": "検出 - インデックス未登録",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/43074",
+   "group": "口コミ",
+   "from": "unknown_to_google",
+   "to": "discovered_not_indexed",
+   "coverage_raw": "検出 - インデックス未登録",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/43091",
+   "group": "口コミ",
+   "from": "unknown_to_google",
+   "to": "discovered_not_indexed",
+   "coverage_raw": "検出 - インデックス未登録",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/43105",
+   "group": "口コミ",
+   "from": "crawled_not_indexed",
+   "to": "indexed",
+   "coverage_raw": "送信して登録されました",
+   "google_canonical": "https://schoolwith.me/reviews/43105",
+   "user_canonical": "https://schoolwith.me/reviews/43105",
+   "last_crawl_time": "2026-12-09T08:25:14Z"
+  },
+  {
+   "url": "https://schoolwith.me/reviews/43150",
    "group": "口コミ",
    "from": "discovered_not_indexed",
    "to": "unknown_to_google",
@@ -123,7 +533,37 @@
    "last_crawl_time": ""
   },
   {
-   "url": "https://schoolwith.me/reviews/41834",
+   "url": "https://schoolwith.me/reviews/43158",
+   "group": "口コミ",
+   "from": "discovered_not_indexed",
+   "to": "indexed",
+   "coverage_raw": "送信して登録されました",
+   "google_canonical": "https://schoolwith.me/reviews/43158",
+   "user_canonical": "https://schoolwith.me/reviews/43158",
+   "last_crawl_time": "2026-12-17T09:24:10Z"
+  },
+  {
+   "url": "https://schoolwith.me/reviews/43167",
+   "group": "口コミ",
+   "from": "unknown_to_google",
+   "to": "discovered_not_indexed",
+   "coverage_raw": "検出 - インデックス未登録",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/43282",
+   "group": "口コミ",
+   "from": "indexed",
+   "to": "crawled_not_indexed",
+   "coverage_raw": "クロール済み - インデックス未登録",
+   "google_canonical": "https://schoolwith.me/reviews/43282",
+   "user_canonical": "https://schoolwith.me/reviews/43282",
+   "last_crawl_time": "2026-11-05T23:32:15Z"
+  },
+  {
+   "url": "https://schoolwith.me/reviews/43286",
    "group": "口コミ",
    "from": "discovered_not_indexed",
    "to": "unknown_to_google",
@@ -133,7 +573,7 @@
    "last_crawl_time": ""
   },
   {
-   "url": "https://schoolwith.me/reviews/41851",
+   "url": "https://schoolwith.me/reviews/43334",
    "group": "口コミ",
    "from": "discovered_not_indexed",
    "to": "unknown_to_google",
@@ -143,7 +583,17 @@
    "last_crawl_time": ""
   },
   {
-   "url": "https://schoolwith.me/reviews/41859",
+   "url": "https://schoolwith.me/reviews/43354",
+   "group": "口コミ",
+   "from": "unknown_to_google",
+   "to": "discovered_not_indexed",
+   "coverage_raw": "検出 - インデックス未登録",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/43370",
    "group": "口コミ",
    "from": "discovered_not_indexed",
    "to": "unknown_to_google",
@@ -153,7 +603,17 @@
    "last_crawl_time": ""
   },
   {
-   "url": "https://schoolwith.me/reviews/41902",
+   "url": "https://schoolwith.me/reviews/43397",
+   "group": "口コミ",
+   "from": "unknown_to_google",
+   "to": "discovered_not_indexed",
+   "coverage_raw": "検出 - インデックス未登録",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/43445",
    "group": "口コミ",
    "from": "discovered_not_indexed",
    "to": "unknown_to_google",
@@ -163,7 +623,37 @@
    "last_crawl_time": ""
   },
   {
-   "url": "https://schoolwith.me/reviews/41969",
+   "url": "https://schoolwith.me/reviews/43461",
+   "group": "口コミ",
+   "from": "unknown_to_google",
+   "to": "discovered_not_indexed",
+   "coverage_raw": "検出 - インデックス未登録",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/43479",
+   "group": "口コミ",
+   "from": "unknown_to_google",
+   "to": "discovered_not_indexed",
+   "coverage_raw": "検出 - インデックス未登録",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/43510",
+   "group": "口コミ",
+   "from": "indexed",
+   "to": "crawled_not_indexed",
+   "coverage_raw": "クロール済み - インデックス未登録",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": "2026-08-04T13:57:53Z"
+  },
+  {
+   "url": "https://schoolwith.me/reviews/43523",
    "group": "口コミ",
    "from": "discovered_not_indexed",
    "to": "unknown_to_google",
@@ -171,16 +661,156 @@
    "google_canonical": "",
    "user_canonical": "",
    "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/43527",
+   "group": "口コミ",
+   "from": "unknown_to_google",
+   "to": "indexed",
+   "coverage_raw": "送信して登録されました",
+   "google_canonical": "https://schoolwith.me/reviews/43527",
+   "user_canonical": "https://schoolwith.me/reviews/43527",
+   "last_crawl_time": "2026-12-12T01:54:21Z"
+  },
+  {
+   "url": "https://schoolwith.me/reviews/43555",
+   "group": "口コミ",
+   "from": "discovered_not_indexed",
+   "to": "unknown_to_google",
+   "coverage_raw": "URL が Google に認識されていません",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/43557",
+   "group": "口コミ",
+   "from": "crawled_not_indexed",
+   "to": "indexed",
+   "coverage_raw": "送信して登録されました",
+   "google_canonical": "https://schoolwith.me/reviews/43557",
+   "user_canonical": "https://schoolwith.me/reviews/43557",
+   "last_crawl_time": "2026-12-16T07:49:24Z"
+  },
+  {
+   "url": "https://schoolwith.me/reviews/43562",
+   "group": "口コミ",
+   "from": "discovered_not_indexed",
+   "to": "unknown_to_google",
+   "coverage_raw": "URL が Google に認識されていません",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/43581",
+   "group": "口コミ",
+   "from": "indexed",
+   "to": "crawled_not_indexed",
+   "coverage_raw": "クロール済み - インデックス未登録",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": "2026-08-07T04:51:48Z"
+  },
+  {
+   "url": "https://schoolwith.me/reviews/43582",
+   "group": "口コミ",
+   "from": "indexed",
+   "to": "crawled_not_indexed",
+   "coverage_raw": "クロール済み - インデックス未登録",
+   "google_canonical": "https://schoolwith.me/reviews/43582",
+   "user_canonical": "https://schoolwith.me/reviews/43582",
+   "last_crawl_time": "2026-08-01T05:05:09Z"
+  },
+  {
+   "url": "https://schoolwith.me/reviews/43583",
+   "group": "口コミ",
+   "from": "discovered_not_indexed",
+   "to": "unknown_to_google",
+   "coverage_raw": "URL が Google に認識されていません",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/43603",
+   "group": "口コミ",
+   "from": "discovered_not_indexed",
+   "to": "unknown_to_google",
+   "coverage_raw": "URL が Google に認識されていません",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/43609",
+   "group": "口コミ",
+   "from": "crawled_not_indexed",
+   "to": "unknown_to_google",
+   "coverage_raw": "URL が Google に認識されていません",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/43634",
+   "group": "口コミ",
+   "from": "unknown_to_google",
+   "to": "discovered_not_indexed",
+   "coverage_raw": "検出 - インデックス未登録",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/43640",
+   "group": "口コミ",
+   "from": "unknown_to_google",
+   "to": "indexed",
+   "coverage_raw": "送信して登録されました",
+   "google_canonical": "https://schoolwith.me/reviews/43640",
+   "user_canonical": "https://schoolwith.me/reviews/43640",
+   "last_crawl_time": "2026-12-08T18:52:54Z"
+  },
+  {
+   "url": "https://schoolwith.me/reviews/43687",
+   "group": "口コミ",
+   "from": "discovered_not_indexed",
+   "to": "unknown_to_google",
+   "coverage_raw": "URL が Google に認識されていません",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/45930",
+   "group": "口コミ",
+   "from": "unchecked",
+   "to": "crawled_not_indexed",
+   "coverage_raw": "クロール済み - インデックス未登録",
+   "google_canonical": "",
+   "user_canonical": "",
+   "last_crawl_time": "2026-12-18T09:13:27Z"
+  },
+  {
+   "url": "https://schoolwith.me/reviews/45931",
+   "group": "口コミ",
+   "from": "unchecked",
+   "to": "indexed",
+   "coverage_raw": "送信して登録されました",
+   "google_canonical": "https://schoolwith.me/reviews/45931",
+   "user_canonical": "https://schoolwith.me/reviews/45931",
+   "last_crawl_time": "2026-12-18T09:10:41Z"
   }
  ],
- "change_count": 16,
+ "change_count": 79,
  "status_cards": [
   {
    "key": "crawled_not_indexed",
    "label": "クロール済み - インデックス未登録",
    "short": "クロール済み・未登録",
-   "count": 206,
-   "delta": 1,
+   "count": 210,
+   "delta": 4,
    "light": "#2a78d6",
    "dark": "#3987e5"
   },
@@ -188,8 +818,8 @@
    "key": "discovered_not_indexed",
    "label": "検出 - インデックス未登録",
    "short": "検出・未登録",
-   "count": 968,
-   "delta": -5,
+   "count": 970,
+   "delta": 2,
    "light": "#eb6834",
    "dark": "#d95926"
   },
@@ -267,18 +897,18 @@
   "rows": [
    {
     "group": "口コミ",
-    "total": 8962,
+    "total": 8964,
     "cells": [
-     7510,
-     181,
-     638,
+     7515,
+     185,
+     640,
      0,
      0,
      0,
      0,
-     633
+     624
     ],
-    "problems": 819
+    "problems": 825
    },
    {
     "group": "コラム",
@@ -286,14 +916,14 @@
     "cells": [
      1900,
      2,
-     20,
+     19,
      0,
      0,
      0,
      3,
-     9
+     10
     ],
-    "problems": 22
+    "problems": 21
    },
    {
     "group": "スクール",
@@ -331,14 +961,14 @@
     "cells": [
      525,
      14,
-     71,
+     72,
      0,
      0,
      0,
      0,
-     47
+     46
     ],
-    "problems": 85
+    "problems": 86
    },
    {
     "group": "国",
@@ -720,6 +1350,15 @@
   },
   {
    "url": "https://schoolwith.me/category/schools/campaign/country_id:2/area_id:2006",
+   "group": "カテゴリ",
+   "status": "検出・未登録",
+   "status_key": "discovered_not_indexed",
+   "gc": "",
+   "uc": "",
+   "crawl": ""
+  },
+  {
+   "url": "https://schoolwith.me/category/schools/campaign/country_id:3/area_id:3003",
    "group": "カテゴリ",
    "status": "検出・未登録",
    "status_key": "discovered_not_indexed",
@@ -1278,15 +1917,6 @@
   },
   {
    "url": "https://schoolwith.me/columns/32558",
-   "group": "コラム",
-   "status": "検出・未登録",
-   "status_key": "discovered_not_indexed",
-   "gc": "",
-   "uc": "",
-   "crawl": ""
-  },
-  {
-   "url": "https://schoolwith.me/columns/32578",
    "group": "コラム",
    "status": "検出・未登録",
    "status_key": "discovered_not_indexed",
@@ -4805,24 +5435,6 @@
    "crawl": "2026-07-15"
   },
   {
-   "url": "https://schoolwith.me/reviews/42192",
-   "group": "口コミ",
-   "status": "クロール済み・未登録",
-   "status_key": "crawled_not_indexed",
-   "gc": "https://schoolwith.me/reviews/42192",
-   "uc": "https://schoolwith.me/reviews/42192",
-   "crawl": "2026-08-02"
-  },
-  {
-   "url": "https://schoolwith.me/reviews/42243",
-   "group": "口コミ",
-   "status": "クロール済み・未登録",
-   "status_key": "crawled_not_indexed",
-   "gc": "https://schoolwith.me/reviews/42243",
-   "uc": "https://schoolwith.me/reviews/42243",
-   "crawl": "2026-08-03"
-  },
-  {
    "url": "https://schoolwith.me/reviews/42306",
    "group": "口コミ",
    "status": "クロール済み・未登録",
@@ -4841,13 +5453,13 @@
    "crawl": "2026-05-11"
   },
   {
-   "url": "https://schoolwith.me/reviews/42340",
+   "url": "https://schoolwith.me/reviews/42369",
    "group": "口コミ",
    "status": "クロール済み・未登録",
    "status_key": "crawled_not_indexed",
-   "gc": "https://schoolwith.me/reviews/42340",
-   "uc": "https://schoolwith.me/reviews/42340",
-   "crawl": "2026-09-27"
+   "gc": "https://schoolwith.me/reviews/42369",
+   "uc": "https://schoolwith.me/reviews/42369",
+   "crawl": "2026-09-24"
   },
   {
    "url": "https://schoolwith.me/reviews/42460",
@@ -4859,15 +5471,6 @@
    "crawl": "2026-11-22"
   },
   {
-   "url": "https://schoolwith.me/reviews/42477",
-   "group": "口コミ",
-   "status": "クロール済み・未登録",
-   "status_key": "crawled_not_indexed",
-   "gc": "https://schoolwith.me/reviews/42477",
-   "uc": "https://schoolwith.me/reviews/42477",
-   "crawl": "2026-08-27"
-  },
-  {
    "url": "https://schoolwith.me/reviews/42556",
    "group": "口コミ",
    "status": "クロール済み・未登録",
@@ -4877,13 +5480,13 @@
    "crawl": "2026-08-24"
   },
   {
-   "url": "https://schoolwith.me/reviews/42689",
+   "url": "https://schoolwith.me/reviews/42584",
    "group": "口コミ",
    "status": "クロール済み・未登録",
    "status_key": "crawled_not_indexed",
-   "gc": "https://schoolwith.me/reviews/42689",
-   "uc": "https://schoolwith.me/reviews/42689",
-   "crawl": "2026-08-17"
+   "gc": "",
+   "uc": "",
+   "crawl": "2026-08-07"
   },
   {
    "url": "https://schoolwith.me/reviews/42744",
@@ -4893,6 +5496,51 @@
    "gc": "https://schoolwith.me/reviews/42744",
    "uc": "https://schoolwith.me/reviews/42744",
    "crawl": "2026-07-04"
+  },
+  {
+   "url": "https://schoolwith.me/reviews/42762",
+   "group": "口コミ",
+   "status": "クロール済み・未登録",
+   "status_key": "crawled_not_indexed",
+   "gc": "",
+   "uc": "",
+   "crawl": "2026-08-03"
+  },
+  {
+   "url": "https://schoolwith.me/reviews/42831",
+   "group": "口コミ",
+   "status": "クロール済み・未登録",
+   "status_key": "crawled_not_indexed",
+   "gc": "",
+   "uc": "",
+   "crawl": "2026-08-06"
+  },
+  {
+   "url": "https://schoolwith.me/reviews/42838",
+   "group": "口コミ",
+   "status": "クロール済み・未登録",
+   "status_key": "crawled_not_indexed",
+   "gc": "https://schoolwith.me/reviews/42838",
+   "uc": "https://schoolwith.me/reviews/42838",
+   "crawl": "2026-11-14"
+  },
+  {
+   "url": "https://schoolwith.me/reviews/42841",
+   "group": "口コミ",
+   "status": "クロール済み・未登録",
+   "status_key": "crawled_not_indexed",
+   "gc": "https://schoolwith.me/reviews/42841",
+   "uc": "https://schoolwith.me/reviews/42841",
+   "crawl": "2026-10-22"
+  },
+  {
+   "url": "https://schoolwith.me/reviews/42919",
+   "group": "口コミ",
+   "status": "クロール済み・未登録",
+   "status_key": "crawled_not_indexed",
+   "gc": "https://schoolwith.me/reviews/42919",
+   "uc": "https://schoolwith.me/reviews/42919",
+   "crawl": "2026-11-11"
   },
   {
    "url": "https://schoolwith.me/reviews/42956",
@@ -4913,13 +5561,13 @@
    "crawl": "2026-07-05"
   },
   {
-   "url": "https://schoolwith.me/reviews/43105",
+   "url": "https://schoolwith.me/reviews/43282",
    "group": "口コミ",
    "status": "クロール済み・未登録",
    "status_key": "crawled_not_indexed",
-   "gc": "",
-   "uc": "",
-   "crawl": "2026-07-31"
+   "gc": "https://schoolwith.me/reviews/43282",
+   "uc": "https://schoolwith.me/reviews/43282",
+   "crawl": "2026-11-05"
   },
   {
    "url": "https://schoolwith.me/reviews/43290",
@@ -4949,6 +5597,15 @@
    "crawl": "2026-06-21"
   },
   {
+   "url": "https://schoolwith.me/reviews/43510",
+   "group": "口コミ",
+   "status": "クロール済み・未登録",
+   "status_key": "crawled_not_indexed",
+   "gc": "",
+   "uc": "",
+   "crawl": "2026-08-04"
+  },
+  {
    "url": "https://schoolwith.me/reviews/43517",
    "group": "口コミ",
    "status": "クロール済み・未登録",
@@ -4958,22 +5615,22 @@
    "crawl": "2026-09-16"
   },
   {
-   "url": "https://schoolwith.me/reviews/43557",
-   "group": "口コミ",
-   "status": "クロール済み・未登録",
-   "status_key": "crawled_not_indexed",
-   "gc": "https://schoolwith.me/reviews/43557",
-   "uc": "https://schoolwith.me/reviews/43557",
-   "crawl": "2026-08-05"
-  },
-  {
-   "url": "https://schoolwith.me/reviews/43609",
+   "url": "https://schoolwith.me/reviews/43581",
    "group": "口コミ",
    "status": "クロール済み・未登録",
    "status_key": "crawled_not_indexed",
    "gc": "",
    "uc": "",
-   "crawl": "2026-06-13"
+   "crawl": "2026-08-07"
+  },
+  {
+   "url": "https://schoolwith.me/reviews/43582",
+   "group": "口コミ",
+   "status": "クロール済み・未登録",
+   "status_key": "crawled_not_indexed",
+   "gc": "https://schoolwith.me/reviews/43582",
+   "uc": "https://schoolwith.me/reviews/43582",
+   "crawl": "2026-08-01"
   },
   {
    "url": "https://schoolwith.me/reviews/43655",
@@ -5262,6 +5919,15 @@
    "gc": "https://schoolwith.me/reviews/45700",
    "uc": "https://schoolwith.me/reviews/45700",
    "crawl": "2026-10-02"
+  },
+  {
+   "url": "https://schoolwith.me/reviews/45930",
+   "group": "口コミ",
+   "status": "クロール済み・未登録",
+   "status_key": "crawled_not_indexed",
+   "gc": "",
+   "uc": "",
+   "crawl": "2026-12-18"
   },
   {
    "url": "https://schoolwith.me/schools/review/20045",
@@ -9107,6 +9773,15 @@
    "crawl": ""
   },
   {
+   "url": "https://schoolwith.me/reviews/42103",
+   "group": "口コミ",
+   "status": "検出・未登録",
+   "status_key": "discovered_not_indexed",
+   "gc": "",
+   "uc": "",
+   "crawl": ""
+  },
+  {
    "url": "https://schoolwith.me/reviews/42121",
    "group": "口コミ",
    "status": "検出・未登録",
@@ -9134,7 +9809,25 @@
    "crawl": ""
   },
   {
-   "url": "https://schoolwith.me/reviews/42189",
+   "url": "https://schoolwith.me/reviews/42138",
+   "group": "口コミ",
+   "status": "検出・未登録",
+   "status_key": "discovered_not_indexed",
+   "gc": "",
+   "uc": "",
+   "crawl": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/42177",
+   "group": "口コミ",
+   "status": "検出・未登録",
+   "status_key": "discovered_not_indexed",
+   "gc": "",
+   "uc": "",
+   "crawl": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/42228",
    "group": "口コミ",
    "status": "検出・未登録",
    "status_key": "discovered_not_indexed",
@@ -9152,7 +9845,7 @@
    "crawl": ""
   },
   {
-   "url": "https://schoolwith.me/reviews/42263",
+   "url": "https://schoolwith.me/reviews/42270",
    "group": "口コミ",
    "status": "検出・未登録",
    "status_key": "discovered_not_indexed",
@@ -9188,6 +9881,15 @@
    "crawl": ""
   },
   {
+   "url": "https://schoolwith.me/reviews/42288",
+   "group": "口コミ",
+   "status": "検出・未登録",
+   "status_key": "discovered_not_indexed",
+   "gc": "",
+   "uc": "",
+   "crawl": ""
+  },
+  {
    "url": "https://schoolwith.me/reviews/42293",
    "group": "口コミ",
    "status": "検出・未登録",
@@ -9198,6 +9900,15 @@
   },
   {
    "url": "https://schoolwith.me/reviews/42303",
+   "group": "口コミ",
+   "status": "検出・未登録",
+   "status_key": "discovered_not_indexed",
+   "gc": "",
+   "uc": "",
+   "crawl": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/42326",
    "group": "口コミ",
    "status": "検出・未登録",
    "status_key": "discovered_not_indexed",
@@ -9224,6 +9935,15 @@
    "crawl": ""
   },
   {
+   "url": "https://schoolwith.me/reviews/42354",
+   "group": "口コミ",
+   "status": "検出・未登録",
+   "status_key": "discovered_not_indexed",
+   "gc": "",
+   "uc": "",
+   "crawl": ""
+  },
+  {
    "url": "https://schoolwith.me/reviews/42371",
    "group": "口コミ",
    "status": "検出・未登録",
@@ -9233,7 +9953,7 @@
    "crawl": ""
   },
   {
-   "url": "https://schoolwith.me/reviews/42380",
+   "url": "https://schoolwith.me/reviews/42431",
    "group": "口コミ",
    "status": "検出・未登録",
    "status_key": "discovered_not_indexed",
@@ -9260,7 +9980,7 @@
    "crawl": ""
   },
   {
-   "url": "https://schoolwith.me/reviews/42439",
+   "url": "https://schoolwith.me/reviews/42438",
    "group": "口コミ",
    "status": "検出・未登録",
    "status_key": "discovered_not_indexed",
@@ -9278,7 +9998,7 @@
    "crawl": ""
   },
   {
-   "url": "https://schoolwith.me/reviews/42449",
+   "url": "https://schoolwith.me/reviews/42446",
    "group": "口コミ",
    "status": "検出・未登録",
    "status_key": "discovered_not_indexed",
@@ -9350,15 +10070,6 @@
    "crawl": ""
   },
   {
-   "url": "https://schoolwith.me/reviews/42497",
-   "group": "口コミ",
-   "status": "検出・未登録",
-   "status_key": "discovered_not_indexed",
-   "gc": "",
-   "uc": "",
-   "crawl": ""
-  },
-  {
    "url": "https://schoolwith.me/reviews/42503",
    "group": "口コミ",
    "status": "検出・未登録",
@@ -9369,15 +10080,6 @@
   },
   {
    "url": "https://schoolwith.me/reviews/42529",
-   "group": "口コミ",
-   "status": "検出・未登録",
-   "status_key": "discovered_not_indexed",
-   "gc": "",
-   "uc": "",
-   "crawl": ""
-  },
-  {
-   "url": "https://schoolwith.me/reviews/42530",
    "group": "口コミ",
    "status": "検出・未登録",
    "status_key": "discovered_not_indexed",
@@ -9404,15 +10106,6 @@
    "crawl": ""
   },
   {
-   "url": "https://schoolwith.me/reviews/42550",
-   "group": "口コミ",
-   "status": "検出・未登録",
-   "status_key": "discovered_not_indexed",
-   "gc": "",
-   "uc": "",
-   "crawl": ""
-  },
-  {
    "url": "https://schoolwith.me/reviews/42553",
    "group": "口コミ",
    "status": "検出・未登録",
@@ -9431,7 +10124,7 @@
    "crawl": ""
   },
   {
-   "url": "https://schoolwith.me/reviews/42559",
+   "url": "https://schoolwith.me/reviews/42578",
    "group": "口コミ",
    "status": "検出・未登録",
    "status_key": "discovered_not_indexed",
@@ -9512,15 +10205,6 @@
    "crawl": ""
   },
   {
-   "url": "https://schoolwith.me/reviews/42714",
-   "group": "口コミ",
-   "status": "検出・未登録",
-   "status_key": "discovered_not_indexed",
-   "gc": "",
-   "uc": "",
-   "crawl": ""
-  },
-  {
    "url": "https://schoolwith.me/reviews/42715",
    "group": "口コミ",
    "status": "検出・未登録",
@@ -9540,15 +10224,6 @@
   },
   {
    "url": "https://schoolwith.me/reviews/42740",
-   "group": "口コミ",
-   "status": "検出・未登録",
-   "status_key": "discovered_not_indexed",
-   "gc": "",
-   "uc": "",
-   "crawl": ""
-  },
-  {
-   "url": "https://schoolwith.me/reviews/42742",
    "group": "口コミ",
    "status": "検出・未登録",
    "status_key": "discovered_not_indexed",
@@ -9584,6 +10259,15 @@
    "crawl": ""
   },
   {
+   "url": "https://schoolwith.me/reviews/42774",
+   "group": "口コミ",
+   "status": "検出・未登録",
+   "status_key": "discovered_not_indexed",
+   "gc": "",
+   "uc": "",
+   "crawl": ""
+  },
+  {
    "url": "https://schoolwith.me/reviews/42778",
    "group": "口コミ",
    "status": "検出・未登録",
@@ -9593,7 +10277,7 @@
    "crawl": ""
   },
   {
-   "url": "https://schoolwith.me/reviews/42792",
+   "url": "https://schoolwith.me/reviews/42825",
    "group": "口コミ",
    "status": "検出・未登録",
    "status_key": "discovered_not_indexed",
@@ -9602,7 +10286,7 @@
    "crawl": ""
   },
   {
-   "url": "https://schoolwith.me/reviews/42825",
+   "url": "https://schoolwith.me/reviews/42840",
    "group": "口コミ",
    "status": "検出・未登録",
    "status_key": "discovered_not_indexed",
@@ -9629,7 +10313,7 @@
    "crawl": ""
   },
   {
-   "url": "https://schoolwith.me/reviews/42897",
+   "url": "https://schoolwith.me/reviews/42915",
    "group": "口コミ",
    "status": "検出・未登録",
    "status_key": "discovered_not_indexed",
@@ -9638,7 +10322,7 @@
    "crawl": ""
   },
   {
-   "url": "https://schoolwith.me/reviews/42915",
+   "url": "https://schoolwith.me/reviews/42917",
    "group": "口コミ",
    "status": "検出・未登録",
    "status_key": "discovered_not_indexed",
@@ -9657,6 +10341,15 @@
   },
   {
    "url": "https://schoolwith.me/reviews/42924",
+   "group": "口コミ",
+   "status": "検出・未登録",
+   "status_key": "discovered_not_indexed",
+   "gc": "",
+   "uc": "",
+   "crawl": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/42925",
    "group": "口コミ",
    "status": "検出・未登録",
    "status_key": "discovered_not_indexed",
@@ -9701,7 +10394,25 @@
    "crawl": ""
   },
   {
+   "url": "https://schoolwith.me/reviews/42972",
+   "group": "口コミ",
+   "status": "検出・未登録",
+   "status_key": "discovered_not_indexed",
+   "gc": "",
+   "uc": "",
+   "crawl": ""
+  },
+  {
    "url": "https://schoolwith.me/reviews/42988",
+   "group": "口コミ",
+   "status": "検出・未登録",
+   "status_key": "discovered_not_indexed",
+   "gc": "",
+   "uc": "",
+   "crawl": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/42993",
    "group": "口コミ",
    "status": "検出・未登録",
    "status_key": "discovered_not_indexed",
@@ -9746,7 +10457,25 @@
    "crawl": ""
   },
   {
+   "url": "https://schoolwith.me/reviews/43063",
+   "group": "口コミ",
+   "status": "検出・未登録",
+   "status_key": "discovered_not_indexed",
+   "gc": "",
+   "uc": "",
+   "crawl": ""
+  },
+  {
    "url": "https://schoolwith.me/reviews/43073",
+   "group": "口コミ",
+   "status": "検出・未登録",
+   "status_key": "discovered_not_indexed",
+   "gc": "",
+   "uc": "",
+   "crawl": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/43074",
    "group": "口コミ",
    "status": "検出・未登録",
    "status_key": "discovered_not_indexed",
@@ -9773,6 +10502,15 @@
    "crawl": ""
   },
   {
+   "url": "https://schoolwith.me/reviews/43091",
+   "group": "口コミ",
+   "status": "検出・未登録",
+   "status_key": "discovered_not_indexed",
+   "gc": "",
+   "uc": "",
+   "crawl": ""
+  },
+  {
    "url": "https://schoolwith.me/reviews/43146",
    "group": "口コミ",
    "status": "検出・未登録",
@@ -9782,25 +10520,16 @@
    "crawl": ""
   },
   {
-   "url": "https://schoolwith.me/reviews/43150",
-   "group": "口コミ",
-   "status": "検出・未登録",
-   "status_key": "discovered_not_indexed",
-   "gc": "",
-   "uc": "",
-   "crawl": ""
-  },
-  {
-   "url": "https://schoolwith.me/reviews/43158",
-   "group": "口コミ",
-   "status": "検出・未登録",
-   "status_key": "discovered_not_indexed",
-   "gc": "",
-   "uc": "",
-   "crawl": ""
-  },
-  {
    "url": "https://schoolwith.me/reviews/43160",
+   "group": "口コミ",
+   "status": "検出・未登録",
+   "status_key": "discovered_not_indexed",
+   "gc": "",
+   "uc": "",
+   "crawl": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/43167",
    "group": "口コミ",
    "status": "検出・未登録",
    "status_key": "discovered_not_indexed",
@@ -9854,15 +10583,6 @@
    "crawl": ""
   },
   {
-   "url": "https://schoolwith.me/reviews/43286",
-   "group": "口コミ",
-   "status": "検出・未登録",
-   "status_key": "discovered_not_indexed",
-   "gc": "",
-   "uc": "",
-   "crawl": ""
-  },
-  {
    "url": "https://schoolwith.me/reviews/43289",
    "group": "口コミ",
    "status": "検出・未登録",
@@ -9899,15 +10619,6 @@
    "crawl": ""
   },
   {
-   "url": "https://schoolwith.me/reviews/43334",
-   "group": "口コミ",
-   "status": "検出・未登録",
-   "status_key": "discovered_not_indexed",
-   "gc": "",
-   "uc": "",
-   "crawl": ""
-  },
-  {
    "url": "https://schoolwith.me/reviews/43339",
    "group": "口コミ",
    "status": "検出・未登録",
@@ -9926,7 +10637,16 @@
    "crawl": ""
   },
   {
-   "url": "https://schoolwith.me/reviews/43370",
+   "url": "https://schoolwith.me/reviews/43354",
+   "group": "口コミ",
+   "status": "検出・未登録",
+   "status_key": "discovered_not_indexed",
+   "gc": "",
+   "uc": "",
+   "crawl": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/43397",
    "group": "口コミ",
    "status": "検出・未登録",
    "status_key": "discovered_not_indexed",
@@ -9953,7 +10673,7 @@
    "crawl": ""
   },
   {
-   "url": "https://schoolwith.me/reviews/43445",
+   "url": "https://schoolwith.me/reviews/43461",
    "group": "口コミ",
    "status": "検出・未登録",
    "status_key": "discovered_not_indexed",
@@ -9972,6 +10692,15 @@
   },
   {
    "url": "https://schoolwith.me/reviews/43474",
+   "group": "口コミ",
+   "status": "検出・未登録",
+   "status_key": "discovered_not_indexed",
+   "gc": "",
+   "uc": "",
+   "crawl": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/43479",
    "group": "口コミ",
    "status": "検出・未登録",
    "status_key": "discovered_not_indexed",
@@ -10016,15 +10745,6 @@
    "crawl": ""
   },
   {
-   "url": "https://schoolwith.me/reviews/43523",
-   "group": "口コミ",
-   "status": "検出・未登録",
-   "status_key": "discovered_not_indexed",
-   "gc": "",
-   "uc": "",
-   "crawl": ""
-  },
-  {
    "url": "https://schoolwith.me/reviews/43531",
    "group": "口コミ",
    "status": "検出・未登録",
@@ -10034,34 +10754,7 @@
    "crawl": ""
   },
   {
-   "url": "https://schoolwith.me/reviews/43555",
-   "group": "口コミ",
-   "status": "検出・未登録",
-   "status_key": "discovered_not_indexed",
-   "gc": "",
-   "uc": "",
-   "crawl": ""
-  },
-  {
-   "url": "https://schoolwith.me/reviews/43562",
-   "group": "口コミ",
-   "status": "検出・未登録",
-   "status_key": "discovered_not_indexed",
-   "gc": "",
-   "uc": "",
-   "crawl": ""
-  },
-  {
    "url": "https://schoolwith.me/reviews/43577",
-   "group": "口コミ",
-   "status": "検出・未登録",
-   "status_key": "discovered_not_indexed",
-   "gc": "",
-   "uc": "",
-   "crawl": ""
-  },
-  {
-   "url": "https://schoolwith.me/reviews/43583",
    "group": "口コミ",
    "status": "検出・未登録",
    "status_key": "discovered_not_indexed",
@@ -10088,15 +10781,6 @@
    "crawl": ""
   },
   {
-   "url": "https://schoolwith.me/reviews/43603",
-   "group": "口コミ",
-   "status": "検出・未登録",
-   "status_key": "discovered_not_indexed",
-   "gc": "",
-   "uc": "",
-   "crawl": ""
-  },
-  {
    "url": "https://schoolwith.me/reviews/43606",
    "group": "口コミ",
    "status": "検出・未登録",
@@ -10107,6 +10791,15 @@
   },
   {
    "url": "https://schoolwith.me/reviews/43630",
+   "group": "口コミ",
+   "status": "検出・未登録",
+   "status_key": "discovered_not_indexed",
+   "gc": "",
+   "uc": "",
+   "crawl": ""
+  },
+  {
+   "url": "https://schoolwith.me/reviews/43634",
    "group": "口コミ",
    "status": "検出・未登録",
    "status_key": "discovered_not_indexed",
@@ -10134,15 +10827,6 @@
   },
   {
    "url": "https://schoolwith.me/reviews/43667",
-   "group": "口コミ",
-   "status": "検出・未登録",
-   "status_key": "discovered_not_indexed",
-   "gc": "",
-   "uc": "",
-   "crawl": ""
-  },
-  {
-   "url": "https://schoolwith.me/reviews/43687",
    "group": "口コミ",
    "status": "検出・未登録",
    "status_key": "discovered_not_indexed",
@@ -11024,7 +11708,7 @@
    "crawl": ""
   }
  ],
- "problems_total": 1175,
+ "problems_total": 1181,
  "problems_truncated": false,
  "unknown_states": [],
  "status_labels": {
